@@ -1,14 +1,14 @@
 {
- "version": "1.1.0 U",
+ "version": "1.2.0 U",
  "notes": {
-  "zh-TW": "‧新增插件自動換上釣魚神器，以及插件小地圖按鈕。\n‧新增打木樁功能。\n‧新增排程功能。\n‧優化新版本時的提醒。\n‧優化掛機中可直接調整掛機頻率與方式。\n‧新增U模式標籤，便於分辨是否正在使用U模式。\n‧微幅調整程式版面與優化介面文字顯示，資訊顯示更完整。\n‧調整U服角色輪替時間設定邏輯：設定分鐘數的角色，每次輪到時從進入遊戲起掛那麼久，不管今天已經掛了多少。\n‧優化跨日判斷與插件詢問時機，換角色更準確。\n‧修復掛機中操作遊戲的判斷。\n‧修復自動登入與程式輸入指令，避免指令之間衝突。\n‧修復 Mac 版無法檢查更新、重新啟動後沒有自動開啟的問題。\n‧修復自動重連期間仍會換角色、可能多開遊戲視窗等多項問題。\n‧優化程式效能。",
-  "zh-CN": "‧新增插件自动换上钓鱼神器，以及插件小地图按钮。\n‧新增打木桩功能。\n‧新增排程功能。\n‧优化新版本时的提醒。\n‧优化挂机中可直接调整挂机频率与方式。\n‧新增U模式标签，便于分辨是否正在使用U模式。\n‧微幅调整程序版面与优化界面文字显示，信息显示更完整。\n‧调整U服角色轮替时间设置逻辑：设置分钟数的角色，每次轮到时从进入游戏起挂那么久，不管今天已经挂了多少。\n‧优化跨日判断与插件询问时机，换角色更准确。\n‧修复挂机中操作游戏的判断。\n‧修复自动登录与程序输入指令，避免指令之间冲突。\n‧修复 Mac 版无法检查更新、重新启动后没有自动打开的问题。\n‧修复自动重连期间仍会换角色、可能多开游戏窗口等多项问题。\n‧优化程序性能。",
-  "EN": "‧Added: the add-on equips the fishing artifact by itself, and an add-on minimap button.\n‧Added: training dummy.\n‧Added: schedules.\n‧Improved: the new version reminder.\n‧Improved: AFK frequency and action can be changed while AFK is running.\n‧Added: a U mode tag, to see at a glance whether U mode is in use.\n‧Small layout changes and clearer interface texts, so information shows in full.\n‧Changed: UWoW character rotation times - a character set to a number of minutes stays that long from entering the game each turn, whatever it already had today.\n‧Improved: the new day check and when the add-on asks, so characters switch more accurately.\n‧Fixed: telling whether you are playing the game during AFK.\n‧Fixed: auto login and the program's typed commands no longer get in each other's way.\n‧Fixed: the Mac version could not check for updates and did not open again after a restart.\n‧Fixed: characters still switched during a reconnect, extra game windows could be opened, and other issues.\n‧Improved: program performance."
+  "zh-TW": "‧優化自動釣魚，速度更快、更準確。\n‧新增U模式釣魚由插件自動換竿、拋竿。\n‧新增自動上魚餌與自動使用神兵之力物品。\n‧新增打木樁錄製功能（僅支援鍵盤）。\n‧新增打木樁「算入掛機時間」與「鎖定鍵盤滑鼠」選項。\n‧新增插件自動領獎資訊與設定窗透明度。\n‧優化自動領獎、伺服器換日與換角色邏輯。\n‧優化斷線重連，可取消重開遊戲。\n‧優化防暫離動作邏輯。\n‧優化UI/UX。\n‧修復角色輪替的多項問題。",
+  "zh-CN": "‧优化自动钓鱼，速度更快、更准确。\n‧新增U模式钓鱼由插件自动换竿、抛竿。\n‧新增自动上鱼饵与自动使用神器能量物品。\n‧新增打木桩录制功能（仅支持键盘）。\n‧新增打木桩「算入挂机时间」与「锁定键盘鼠标」选项。\n‧新增插件自动领奖信息与设置窗口透明度。\n‧优化自动领奖、服务器换日与换角色逻辑。\n‧优化断线重连，可取消重开游戏。\n‧优化防暂离动作逻辑。\n‧优化UI/UX。\n‧修复角色轮替的多项问题。",
+  "EN": "‧Improved fishing: faster and more accurate.\n‧New: in U mode the add-on equips the pole and casts by itself.\n‧New: lures and artifact power items are used automatically.\n‧New: training dummy recording (keyboard only).\n‧New training dummy options: \"Counts as AFK time\" and \"Lock keyboard and mouse\".\n‧New: the add-on's reward info and panel see-through.\n‧Improved reward claiming, the server's new day and character switching.\n‧Improved reconnect: reopening the game can be cancelled.\n‧Improved anti-AFK actions.\n‧Improved UI/UX.\n‧Fixed several character rotation issues."
  },
  "mac": {
-  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.1.0/AzerothAFKPulse-for-U-mac.zip",
-  "sha256": "19d80cbdfa555c15a1c91bfb52087e0e876b7ed128a82ae59afd5cddfc2030cf",
-  "size": 106660680
+  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.0/AzerothAFKPulse-for-U-mac.zip",
+  "sha256": "0aac145a32d133b40da78da1949d17c78cc53c087033855817bcf33203e9b50e",
+  "size": 102791797
  },
- "sig": "24515ac761a2949e254ba1f0e52f25dd163b3e80d88dc299cad7b1d268ce27500e5b9484631fc6da88ea03fdc7d6bf7dd91d97fd766bb20273e8f639be50e30f"
+ "sig": "fba2de9ac25c8988be1559591c93faa4ea8b9cf61ebedd68c659debc28b9ba8c049f53ea3573e6b3942a6ece79a574e3026b5c3792238ee5061ab5b48a72ad09"
 }
