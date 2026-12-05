@@ -10,5 +10,10 @@
   "sha256": "ec7639ece5deb20bae053105c4f1de1beca73230e4cfe52d06a1669c9d57043f",
   "size": 104396288
  },
- "sig": "aa0f59edcbd45e260be759eea410f3f9cd2fd074b9e47c5f8e21f43bf83bef5d113beceebba6365b940e15a92aca909f9d140e039cadee8cc38b8e932d40380d"
+ "mac": {
+  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.0/AzerothAFKPulse-for-U-mac.zip",
+  "sha256": "0aac145a32d133b40da78da1949d17c78cc53c087033855817bcf33203e9b50e",
+  "size": 102791797
+ },
+ "sig": "b947d0690007d7a4fc27e804badfb4f37c1d06a22f4222a76d716201b6668606c85dcc51176d58c9ba334e8e00fb5661d1ff70c2b396585bd97c51bbc5200b07"
 }
