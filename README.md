@@ -73,7 +73,7 @@ Azeroth AFK Pulse 是一款專為《魔獸世界》設計的掛機與釣魚工�
 - **斷線自動重連**：偵測到斷線後自動重新開啟遊戲並登入，回到原本的角色繼續掛機。
 - **自動切換角色**：依照你排好的角色清單，時間到就自動換下一個角色；多個視窗可以同時各自輪替。
 - **手機通知（ntfy）**：斷線、恢復連線、換角色、任務開始與結束等狀況即時推送到手機，人不在電腦前也能掌握掛機狀態。
-- **自動釣魚**：依你截取的浮標圖片自動拋竿與收竿。
+- **智慧釣魚**：程式自己找浮標、在魚咬鉤時收竿，不用截圖，換浮標也找得到；釣魚中即時顯示釣到幾條、每小時幾條。
 - **不侵入遊戲**：不讀寫遊戲記憶體、不注入程式碼，只靠畫面辨識與模擬鍵盤滑鼠運作（見下方「運作原理」）。
 
 ### 兩個版本
@@ -98,14 +98,15 @@ for U 版會另外安裝一個遊戲插件，使用的是遊戲官方開放的�
 ## 主要功能
 
 - **帳號登入**：儲存多組帳號，一鍵自動登入，可同時開啟多個遊戲視窗。
-- **斷線自動重連**：偵測到斷線後自動重新登入，回到原本的角色繼續掛機。
+- **斷線自動重連**：偵測到斷線後自動重新登入，回到原本的角色繼續掛機。遊戲有更新時會等更新完成再繼續，不會中斷。
 - **自動掛機**：提供循環、定時與角色輪替三種方式，每個遊戲視窗各自設定，可在背景執行。
 - **角色輪替掛機**：每個遊戲視窗可依清單輪流掛不同角色；同一個視窗內輪替的是同一個帳號、同一個伺服器的角色。多個視窗可以同時各自輪替。
-- **自動釣魚**：依你截取的浮標圖片自動拋竿與收竿。
+- **自動釣魚**：有兩種方式。「智慧釣魚」（預設）由程式自己找浮標，內建的 AI 模型在你的電腦上判斷哪個是浮標，不用截圖，換浮標也找得到；「截圖釣魚」依你截取的浮標圖片找浮標。釣魚中會即時顯示釣到、每小時的數量與釣了多久。
 - **打木樁**：讓一個或多個遊戲視窗照順序自動按技能鍵，可自訂按鍵順序、次數與等待秒數，並設定結束條件；掛機中的視窗也能打木樁，打完繼續掛機。也可以直接錄製你在遊戲裡打的一輪，自動排好按鍵（僅支援鍵盤）。
 - **排程**：到了設定的時間自動開啟遊戲、登入並開始掛機或打木樁，可每週重複或只執行一次。
 - **手機通知**：斷線、恢復連線、換角色、任務開始與結束等狀況，即時推送到手機。
 - **懸浮視窗**：不開啟主視窗也能查看與控制目前的任務。
+- **問題回報**：「功能設定」最下方的「打包紀錄」會把記錄檔打包成一個壓縮檔存到你的電腦，由你自己傳給開發者；不含密碼。
 - **for U 版專屬**：搭配專用遊戲插件，依伺服器記錄的掛機時間換角色，達標後自動領取獎勵；U 模式的視窗、帳號與主程式會標示「U」，一眼就能分辨插件是否已連上。
 - 介面支援繁體中文、简体中文與 English，並提供淺色與深色主題。
 
@@ -115,17 +116,18 @@ for U 版會另外安裝一個遊戲插件，使用的是遊戲官方開放的�
 
 - 同一時間只能有**一個**遊戲視窗釣魚。
 - 釣魚中的遊戲視窗必須保持在**前景**，無法在背景執行。
+- 釣魚與打木樁不能同時進行。
 
 ## for U 版遊戲插件
 
 for U 版附帶一個專用的遊戲插件「Azeroth AFK Pulse for U」，由程式自動安裝與更新，不需要自己下載。插件與程式即時連動，讓 U 服的掛機更省事：
 
 - **今日掛機進度**：在遊戲畫面上以狀態條顯示伺服器記錄的今日掛機時間、距離達標還有多久，以及獎勵是否已領取。狀態條可以拖動、縮放與鎖定。
-- **自動領取獎勵**：掛機時間達標後自動領取獎勵，可選擇不顯示獎勵視窗、在背景領取。可查看本週簽到天數、獎勵內容與各角色的領取紀錄；有錯過的天數時，可以在插件內補簽。
+- **自動領取獎勵**：掛機時間達標後自動領取獎勵（戰鬥中也會領取），可選擇不顯示獎勵視窗、在背景領取。可查看本週簽到天數、獎勵內容與各角色的領取紀錄；有錯過的天數時，可以在插件內補簽。
 - **依伺服器時間換角色**：每個角色可以設定自己的目標分鐘數（預設掛滿 120 分），達標後由程式自動換下一個角色。如果時間到時你正在打字、操作角色，或在副本、隊伍中，插件會先詢問你要現在換還是稍後再換，不會直接打斷你；伺服器換日時你正在玩，也會先詢問。
 - **遊戲內管理輪替清單**：在遊戲內就能查看與調整輪替順序（拖動排序）、加入或移除角色、暫停輪替，或立即換下一個角色；修改約 2 秒就會同步到程式。
 - **自動功能**（全部預設關閉，勾選後立即生效）：開商人時自動修裝、自動賣灰色物品；競技場／戰場結束自動離開；自動確認隨機隊伍職責、自動回應準備確認；自動拒絕決鬥、自動接受復活、自動跳過過場動畫。
-- **釣魚功能**：自動拾取；釣魚時由插件自動換上釣魚神器並拋竿（停止後換回原本的武器），快捷列不用另外放釣魚技能；自動上魚餌（在插件的「釣魚」分頁選擇），背包快滿時自動使用神兵之力物品；手上拿著釣竿時，快速按兩下右鍵也能拋竿。
+- **釣魚功能**：自動拾取；釣魚時由插件自動換上釣魚神器並拋竿（停止後換回原本的武器），快捷列不用另外放釣魚技能；自動上魚餌（在插件的「釣魚」分頁選擇，最多 10 個），也可以放一個浮標玩具，拋竿前先換好浮標外觀；背包快滿時自動使用神兵之力物品；手上拿著釣竿時，快速按兩下右鍵也能拋竿。
 - **小地圖按鈕**：從小地圖按鈕，或遊戲的「介面 → 插件」開啟插件設定。
 - **聊天指令**：`/aap` 開關設定、`/aap hud` 開關狀態條、`/aap pause` 暫停／繼續輪替、`/aap next` 立即換下一個角色。
 
@@ -238,7 +240,7 @@ Azeroth AFK Pulse 是一款专为《魔兽世界》设计的挂机与钓鱼工�
 - **断线自动重连**：检测到断线后自动重新打开游戏并登录，回到原本的角色继续挂机。
 - **自动切换角色**：依照你排好的角色清单，时间到就自动换下一个角色；多个窗口可以同时各自轮替。
 - **手机通知（ntfy）**：断线、恢复连接、换角色、任务开始与结束等状况即时推送到手机，人不在电脑前也能掌握挂机状态。
-- **自动钓鱼**：依你截取的浮标图片自动抛竿与收竿。
+- **智能钓鱼**：程序自己找浮标、在鱼咬钩时收竿，不用截图，换浮标也找得到；钓鱼中实时显示钓到几条、每小时几条。
 - **不侵入游戏**：不读写游戏内存、不注入代码，只靠画面辨识与模拟键盘鼠标运作（见下方「运作原理」）。
 
 ### 两个版本
@@ -263,14 +265,15 @@ for U 版会另外安装一个游戏插件，使用的是游戏官方开放的�
 ## 主要功能
 
 - **账号登录**：保存多组账号，一键自动登录，可同时打开多个游戏窗口。
-- **断线自动重连**：检测到断线后自动重新登录，回到原本的角色继续挂机。
+- **断线自动重连**：检测到断线后自动重新登录，回到原本的角色继续挂机。游戏有更新时会等更新完成再继续，不会中断。
 - **自动挂机**：提供循环、定时与角色轮替三种方式，每个游戏窗口各自设置，可在后台运行。
 - **角色轮替挂机**：每个游戏窗口可依清单轮流挂不同角色；同一个窗口内轮替的是同一个账号、同一个服务器的角色。多个窗口可以同时各自轮替。
-- **自动钓鱼**：依你截取的浮标图片自动抛竿与收竿。
+- **自动钓鱼**：有两种方式。“智能钓鱼”（默认）由程序自己找浮标，内置的 AI 模型在你的电脑上判断哪个是浮标，不用截图，换浮标也找得到；“截屏钓鱼”依你截取的浮标图片找浮标。钓鱼中会实时显示钓到、每小时的数量与钓了多久。
 - **打木桩**：让一个或多个游戏窗口按顺序自动按技能键，可自定义按键顺序、次数与等待秒数，并设置结束条件；挂机中的窗口也能打木桩，打完继续挂机。也可以直接录制你在游戏里打的一轮，自动排好按键（仅支持键盘）。
 - **排程**：到了设置的时间自动打开游戏、登录并开始挂机或打木桩，可每周重复或只执行一次。
 - **手机通知**：断线、恢复连接、换角色、任务开始与结束等状况，即时推送到手机。
 - **悬浮窗口**：不打开主窗口也能查看与控制目前的任务。
+- **问题反馈**：「功能设置」最下方的「打包记录」会把日志打包成一个压缩包存到你的电脑，由你自己发给开发者；不含密码。
 - **for U 版专属**：搭配专用游戏插件，依服务器记录的挂机时间换角色，达标后自动领取奖励；U 模式的窗口、账号与主程序会标示「U」，一眼就能分辨插件是否已连上。
 - 界面支持繁体中文、简体中文与 English，并提供浅色与深色主题。
 
@@ -280,17 +283,18 @@ for U 版会另外安装一个游戏插件，使用的是游戏官方开放的�
 
 - 同一时间只能有**一个**游戏窗口钓鱼。
 - 钓鱼中的游戏窗口必须保持在**前台**，无法在后台运行。
+- 钓鱼与打木桩不能同时进行。
 
 ## for U 版游戏插件
 
 for U 版附带一个专用的游戏插件「Azeroth AFK Pulse for U」，由程序自动安装与更新，不需要自己下载。插件与程序即时连动，让 U 服的挂机更省事：
 
 - **今日挂机进度**：在游戏画面上以状态条显示服务器记录的今日挂机时间、距离达标还有多久，以及奖励是否已领取。状态条可以拖动、缩放与锁定。
-- **自动领取奖励**：挂机时间达标后自动领取奖励，可选择不显示奖励窗口、在后台领取。可查看本周签到天数、奖励内容与各角色的领取记录；有错过的天数时，可以在插件内补签。
+- **自动领取奖励**：挂机时间达标后自动领取奖励（战斗中也会领取），可选择不显示奖励窗口、在后台领取。可查看本周签到天数、奖励内容与各角色的领取记录；有错过的天数时，可以在插件内补签。
 - **依服务器时间换角色**：每个角色可以设置自己的目标分钟数（默认挂满 120 分），达标后由程序自动换下一个角色。如果时间到时你正在打字、操作角色，或在副本、队伍中，插件会先询问你要现在换还是稍后再换，不会直接打断你；服务器换日时你正在玩，也会先询问。
 - **游戏内管理轮替清单**：在游戏内就能查看与调整轮替顺序（拖动排序）、加入或移除角色、暂停轮替，或立即换下一个角色；修改约 2 秒就会同步到程序。
 - **自动功能**（全部默认关闭，勾选后立即生效）：开商人时自动修装、自动卖灰色物品；竞技场／战场结束自动离开；自动确认随机队伍职责、自动回应准备确认；自动拒绝决斗、自动接受复活、自动跳过过场动画。
-- **钓鱼功能**：自动拾取；钓鱼时由插件自动换上钓鱼神器并抛竿（停止后换回原本的武器），动作条不用另外放钓鱼技能；自动上鱼饵（在插件的“钓鱼”分页选择），背包快满时自动使用神器能量物品；手上拿着钓竿时，快速按两下右键也能抛竿。
+- **钓鱼功能**：自动拾取；钓鱼时由插件自动换上钓鱼神器并抛竿（停止后换回原本的武器），动作条不用另外放钓鱼技能；自动上鱼饵（在插件的“钓鱼”分页选择，最多 10 个），也可以放一个浮标玩具，抛竿前先换好浮标外观；背包快满时自动使用神器能量物品；手上拿着钓竿时，快速按两下右键也能抛竿。
 - **小地图按钮**：从小地图按钮，或游戏的「界面 → 插件」打开插件设置。
 - **聊天指令**：`/aap` 开关设置、`/aap hud` 开关状态条、`/aap pause` 暂停／继续轮替、`/aap next` 立即换下一个角色。
 
@@ -403,7 +407,7 @@ Azeroth AFK Pulse is a free AFK and fishing tool built for World of Warcraft, av
 - **Auto reconnect**: after a disconnect, the game is reopened and logged in again automatically, and you return to the same character to continue.
 - **Automatic character switching**: when the time is up, the next character on your list is switched in automatically; several windows can rotate at the same time.
 - **Phone alerts (ntfy)**: disconnects, reconnects, character switches, tasks starting and ending are pushed to your phone as they happen, so you always know the AFK status even away from your computer.
-- **Auto fishing**: casts and reels in automatically, based on a picture of the bobber you capture.
+- **Smart fishing**: the program finds the bobber itself and reels in when a fish bites; no picture needed, and a new bobber is found too. While fishing it shows the catches and the catches per hour.
 - **Non-intrusive**: never reads or writes game memory or injects code; it works only through screen recognition and simulated keyboard and mouse input (see "How it works" below).
 
 ### Two editions
@@ -428,14 +432,15 @@ Setting the game's display mode to **"Windowed (Fullscreen)"** gives the most re
 ## Features
 
 - **Login**: save several accounts and log in with one click; multiple game windows are supported.
-- **Auto reconnect**: logs in again after a disconnect and goes back to the same character to continue.
+- **Auto reconnect**: logs in again after a disconnect and goes back to the same character to continue. When the game has an update, it waits for the update to finish and carries on.
 - **AFK**: loop, timed and character rotation modes, set per game window and able to run in the background.
 - **Character rotation**: each game window can rotate through a list of characters; the characters in one window share the same account and the same server. Several windows can rotate at the same time.
-- **Fishing**: casts and reels in automatically, based on a picture of the bobber you capture.
+- **Fishing**: two ways. "Smart" (the default) finds the bobber itself: a built-in AI model on your computer tells which thing is the bobber, no picture needed, and a new bobber is found too. "Picture" looks for the bobber picture you capture. While fishing, the catches, catches per hour and the time are shown live.
 - **Training dummy**: one or more game windows press your skill keys in order, with your own key order, presses and waits, and an end condition; a window that is AFK can join too and goes back to AFK afterwards. You can also record one round as you play it in the game and the keys are set up for you (keyboard only).
 - **Schedules**: at the set time the game is started, logged in, and AFK or the training dummy begins; weekly or just once.
 - **Phone alerts**: disconnects, reconnects, character switches, tasks starting and ending, sent to your phone as they happen.
 - **Floating window**: see and control the current task without opening the main window.
+- **Report a problem**: "Pack logs" at the bottom of Settings saves the log files as one zip on your computer for you to send to the developer; no passwords inside.
 - **for U edition only**: works with its own game add-on to switch characters by the AFK time the server records, and claims the reward automatically; U mode windows, accounts and games carry a "U" tag that also shows whether the add-on is linked.
 - Interface in Traditional Chinese, Simplified Chinese and English, with light and dark themes.
 
@@ -445,17 +450,18 @@ To keep to the rule of never intruding into the game, fishing relies only on ima
 
 - Only **one** game window can fish at a time.
 - The fishing window must stay in the **foreground**; fishing cannot run in the background.
+- Fishing and the training dummy cannot run at the same time.
 
 ## The for U game add-on
 
 The for U edition comes with its own game add-on, "Azeroth AFK Pulse for U", which the program installs and updates for you; there is nothing to download separately. The add-on works hand in hand with the program to make AFK on the U server easier:
 
 - **Today's AFK progress**: a status bar in the game shows today's AFK time as recorded by the server, how long until the target, and whether the reward has been claimed. The bar can be moved, resized and locked.
-- **Automatic reward**: once the AFK time reaches the target, the reward is claimed automatically, optionally in the background without showing the reward window. You can see this week's sign-in days, the rewards and each character's claim record, and make up missed days in the add-on.
+- **Automatic reward**: once the AFK time reaches the target, the reward is claimed automatically (also in combat), optionally in the background without showing the reward window. You can see this week's sign-in days, the rewards and each character's claim record, and make up missed days in the add-on.
 - **Switching by the server's AFK time**: each character can have its own target in minutes (full 120 minutes by default); when it is reached, the program switches to the next character. If you are typing, moving your character, or in an instance or a group at that moment, the add-on first asks whether to switch now or later instead of interrupting you; the same when the server starts its new day while you are playing.
 - **Manage the rotation in the game**: view and change the rotation order (drag to reorder), add or remove characters, pause the rotation or switch to the next character right away, all inside the game; changes reach the program within about 2 seconds.
 - **Automation** (all off by default, takes effect as soon as it is ticked): repair and sell grey items at merchants; leave finished arenas and battlegrounds; accept dungeon role checks and answer ready checks; decline duels, accept resurrections and skip cinematics.
-- **Fishing help**: auto loot; while fishing, the add-on equips the fishing artifact and casts (your weapon back afterwards), so the Fishing spell itself is not needed on a bar; lures are put on (pick them on the add-on's Fishing page) and artifact power items are used when the bags are nearly full; a quick double right-click also casts while a fishing pole is in hand.
+- **Fishing help**: auto loot; while fishing, the add-on equips the fishing artifact and casts (your weapon back afterwards), so the Fishing spell itself is not needed on a bar; lures are put on (pick up to 10 on the add-on's Fishing page), and a bobber toy can change the bobber's look before each cast; artifact power items are used when the bags are nearly full; a quick double right-click also casts while a fishing pole is in hand.
 - **Minimap button**: opens the add-on settings, as does the game's Interface > AddOns.
 - **Chat commands**: `/aap` opens the settings, `/aap hud` shows or hides the status bar, `/aap pause` pauses or resumes the rotation, `/aap next` switches to the next character right away.
 
@@ -594,7 +600,8 @@ See the Guide page in the program for more help.
 - **不收集個人資料**：使用本程式不需要註冊或登入任何帳號；程式沒有任何使用統計、追蹤或廣告，也不會將你的資料傳送給開發者或任何第三方。你的遊戲帳號密碼只保存在你自己的電腦上（見下方「帳號密碼」）。
 - **本機儲存**：設定、掛機紀錄、記錄檔與你截取的浮標圖片，都只保存在你電腦上的程式資料夾中（見「資料存放位置」）。
 - **帳號密碼**：帳號密碼只保存在你的電腦上，並使用作業系統內建的加密機制保護：Windows 使用 DPAPI，與目前的 Windows 使用者帳戶綁定；macOS 存放在系統「鑰匙圈」中。加密後的資料只能在原本的電腦、原本的使用者帳戶上解開，即使將檔案複製到其他電腦或其他使用者帳戶，也無法讀取。
-- **畫面辨識**：程式只在記憶體中即時分析遊戲畫面，不會保存或上傳任何畫面。
+- **畫面辨識**：程式只在記憶體中即時分析遊戲畫面，不會保存或上傳任何畫面。智慧釣魚的 AI 模型也只在你的電腦上執行。
+- **問題回報**：「打包紀錄」只把記錄檔存成你電腦上的壓縮檔，不會自動傳送；密碼與手機通知的頻道名稱不會放進去，要不要傳給開發者由你決定。
 - **網路連線**：程式只會在下列情況連線：
   - **檢查與下載更新**：只連線到官方發佈頁（GitHub：https://github.com/yaotingshiu/azeroth-afk-pulse-releases），讀取最新版本號並下載經數位簽章驗證的更新檔，不會傳送你的任何資料。
   - **手機通知**（需自行開啟）：通知內容會經由 ntfy 推播服務（ntfy.sh）傳送到你的手機；未開啟時不會傳送。
@@ -608,7 +615,8 @@ See the Guide page in the program for more help.
 - **No personal data collected**: you do not need to register or sign in to anything to use the program; it has no usage statistics, tracking or advertising, and sends none of your data to the developer or any third party. Your game account passwords stay on your own computer (see "Account passwords" below).
 - **Stored on your computer**: settings, AFK records, log files and the bobber pictures you capture are kept only in the program's data folder on your computer (see "Where data is stored").
 - **Account passwords**: account passwords are kept only on your computer and protected by the operating system's built-in encryption: DPAPI on Windows, tied to your current Windows user account, and the system Keychain on macOS. The encrypted data can only be unlocked on the same computer and the same user account; copied to another computer or another user account, it cannot be read.
-- **Screen recognition**: the program analyzes the game screen in memory only, as it happens, and never saves or uploads any screen image.
+- **Screen recognition**: the program analyzes the game screen in memory only, as it happens, and never saves or uploads any screen image. Smart fishing's AI model also runs only on your computer.
+- **Report a problem**: "Pack logs" only saves the log files as a zip on your computer and sends nothing by itself; passwords and the phone alert channel name are left out, and whether to send it to the developer is up to you.
 - **Network connections**: the program connects to the internet only in these cases:
   - **Checking for and downloading updates**: only the official release page (GitHub: https://github.com/yaotingshiu/azeroth-afk-pulse-releases), to read the latest version number and download update files verified by digital signature. None of your data is sent.
   - **Phone alerts** (only if you turn them on): the alert text is sent to your phone through the ntfy push service (ntfy.sh). Nothing is sent while alerts are off.
