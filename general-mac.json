@@ -1,14 +1,14 @@
 {
- "version": "1.2.0",
+ "version": "1.2.1",
  "notes": {
-  "zh-TW": "‧優化自動釣魚，速度更快、更準確。\n‧新增自動上魚餌。\n‧新增打木樁錄製功能。\n‧優化斷線重連，可取消重開遊戲。\n‧優化防暫離動作邏輯。\n‧優化UI/UX。\n‧修復打木樁按鍵與指令衝突、角色輪替的問題。",
-  "zh-CN": "‧优化自动钓鱼，速度更快、更准确。\n‧新增自动上鱼饵。\n‧新增打木桩录制功能。\n‧优化断线重连，可取消重开游戏。\n‧优化防暂离动作逻辑。\n‧优化UI/UX。\n‧修复打木桩按键与指令冲突、角色轮替的问题。",
-  "EN": "‧Improved fishing: faster and more accurate.\n‧New: lures are used automatically.\n‧New: training dummy recording.\n‧Improved reconnect: reopening the game can be cancelled.\n‧Improved anti-AFK actions.\n‧Improved UI/UX.\n‧Fixed the training dummy's keys clashing with typed commands, and character rotation issues."
+  "zh-TW": "‧新增智慧釣魚，導入AI模型，並優化釣魚邏輯演算法。\n‧新增釣魚中即時成績（釣到、每小時）。\n‧優化自動登入與斷線重連，遊戲更新時會等待完成，不再中斷。\n‧優化斷線重連功能。\n‧新增「打包紀錄」，回報問題更方便。\n‧修復魚餌清單重開程式後消失的問題。\n‧修復角色輪替「跑完後」的問題。\n‧修復懸浮窗Bug。",
+  "zh-CN": "‧新增智能钓鱼，导入AI模型，并优化钓鱼逻辑算法。\n‧新增钓鱼中实时成绩（钓到、每小时）。\n‧优化自动登录与断线重连，游戏更新时会等待完成，不再中断。\n‧优化断线重连功能。\n‧新增「打包记录」，反馈问题更方便。\n‧修复鱼饵清单重开程序后消失的问题。\n‧修复角色轮替「跑完后」的问题。\n‧修复悬浮窗Bug。",
+  "EN": "‧New: smart fishing with an AI model, and an improved fishing logic.\n‧New: live fishing results while fishing (caught, per hour).\n‧Improved auto login and reconnect: a game update is waited on, nothing is interrupted.\n‧Improved reconnect.\n‧New: \"Pack logs\" makes reporting a problem easier.\n‧Fixed the lure lists disappearing after restarting the program.\n‧Fixed a character rotation issue after a round was finished.\n‧Fixed floating window bugs."
  },
  "mac": {
-  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.0/AzerothAFKPulse-mac.zip",
-  "sha256": "cd8a23fa06935c1e2a066d6da54b3be188b114b13698adb4e99d6e35e6ec5271",
-  "size": 99309450
+  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.1/AzerothAFKPulse-mac.zip",
+  "sha256": "2c26aab8135b31bf71e405abbbe3e882cd1533c0f933b47c7f1ff3779935b7fe",
+  "size": 99948649
  },
- "sig": "17f8cdbaea486fad21dd9793594bfe4df1077c54f1d88ba2914dd6ac75dbbc47ea457aac28ed957046fd60d145b620bf88b40055f5b75c8e3dc430e768380507"
+ "sig": "f39fcde1e079f79d12727fdc58f0943c1c720176d8cafb010fab9aecdb3865e2299a7a422ca03b664d899cee0cfdceab405144c6274d9fe0614593e35676b703"
 }
