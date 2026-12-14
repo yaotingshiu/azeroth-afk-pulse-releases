@@ -1,14 +1,14 @@
 {
- "version": "1.2.0 U",
+ "version": "1.2.1 U",
  "notes": {
-  "zh-TW": "‧優化自動釣魚，速度更快、更準確。\n‧新增U模式釣魚由插件自動換竿、拋竿。\n‧新增自動上魚餌與自動使用神兵之力物品。\n‧新增打木樁錄製功能（僅支援鍵盤）。\n‧新增打木樁「算入掛機時間」與「鎖定鍵盤滑鼠」選項。\n‧新增插件自動領獎資訊與設定窗透明度。\n‧優化自動領獎、伺服器換日與換角色邏輯。\n‧優化斷線重連，可取消重開遊戲。\n‧優化防暫離動作邏輯。\n‧優化UI/UX。\n‧修復角色輪替的多項問題。",
-  "zh-CN": "‧优化自动钓鱼，速度更快、更准确。\n‧新增U模式钓鱼由插件自动换竿、抛竿。\n‧新增自动上鱼饵与自动使用神器能量物品。\n‧新增打木桩录制功能（仅支持键盘）。\n‧新增打木桩「算入挂机时间」与「锁定键盘鼠标」选项。\n‧新增插件自动领奖信息与设置窗口透明度。\n‧优化自动领奖、服务器换日与换角色逻辑。\n‧优化断线重连，可取消重开游戏。\n‧优化防暂离动作逻辑。\n‧优化UI/UX。\n‧修复角色轮替的多项问题。",
-  "EN": "‧Improved fishing: faster and more accurate.\n‧New: in U mode the add-on equips the pole and casts by itself.\n‧New: lures and artifact power items are used automatically.\n‧New: training dummy recording (keyboard only).\n‧New training dummy options: \"Counts as AFK time\" and \"Lock keyboard and mouse\".\n‧New: the add-on's reward info and panel see-through.\n‧Improved reward claiming, the server's new day and character switching.\n‧Improved reconnect: reopening the game can be cancelled.\n‧Improved anti-AFK actions.\n‧Improved UI/UX.\n‧Fixed several character rotation issues."
+  "zh-TW": "‧新增智慧釣魚，導入AI模型，並優化釣魚邏輯演算法。\n‧新增釣魚中即時成績（釣到、漏掉、每小時）。\n‧優化及修復插件自動領獎，戰鬥中也會領取，並設有多層保護，避免沒領到獎勵。\n‧新增插件浮標玩具欄位，魚餌最多 10 個。\n‧新增角色名稱備註與加入學到的角色。\n‧優化角色輪替，修復換錯角色的問題。\n‧優化自動登入與斷線重連，遊戲更新時會等待完成，不再中斷。\n‧優化斷線重連功能。\n‧新增「打包紀錄」，回報問題更方便。\n‧修復部分設定重開程式後沒有記住的問題。\n‧修復角色輪替「跑完後」的問題。\n‧修復懸浮窗Bug。",
+  "zh-CN": "‧新增智能钓鱼，导入AI模型，并优化钓鱼逻辑算法。\n‧新增钓鱼中实时成绩（钓到、漏掉、每小时）。\n‧优化及修复插件自动领奖，战斗中也会领取，并设有多层保护，避免没领到奖励。\n‧新增插件浮标玩具栏位，鱼饵最多 10 个。\n‧新增角色名称备注与加入学到的角色。\n‧优化角色轮替，修复换错角色的问题。\n‧优化自动登录与断线重连，游戏更新时会等待完成，不再中断。\n‧优化断线重连功能。\n‧新增「打包记录」，反馈问题更方便。\n‧修复部分设置重开程序后没有记住的问题。\n‧修复角色轮替「跑完后」的问题。\n‧修复悬浮窗Bug。",
+  "EN": "‧New: smart fishing with an AI model, and an improved fishing logic.\n‧New: live fishing results while fishing (caught, missed, per hour).\n‧Improved and fixed the add-on's reward claiming: it also claims in combat, with several safeguards so no reward is missed.\n‧New: a bobber toy slot in the add-on; up to 10 lures.\n‧New: notes on character names, and adding the characters learned.\n‧Improved character rotation; fixed switching to the wrong character.\n‧Improved auto login and reconnect: a game update is waited on, nothing is interrupted.\n‧Improved reconnect.\n‧New: \"Pack logs\" makes reporting a problem easier.\n‧Fixed some settings not being remembered after restarting the program.\n‧Fixed a character rotation issue after a round was finished.\n‧Fixed floating window bugs."
  },
  "windows": {
-  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.0/AzerothAFKPulse-for-U-Setup.exe",
-  "sha256": "ec7639ece5deb20bae053105c4f1de1beca73230e4cfe52d06a1669c9d57043f",
-  "size": 104396288
+  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.1/AzerothAFKPulse-for-U-Setup.exe",
+  "sha256": "db7de28ae2d7597add3ed21ed757fa193be5a84f0cb41a683ac4aa7dbb24a2af",
+  "size": 105370624
  },
- "sig": "aa0f59edcbd45e260be759eea410f3f9cd2fd074b9e47c5f8e21f43bf83bef5d113beceebba6365b940e15a92aca909f9d140e039cadee8cc38b8e932d40380d"
+ "sig": "c93ee5fab81080a5d90bf66a612c11201db5e9bf795496645116e0c48ddf0d61748f3b0a9f6ba71a77051da51fbd1231e494f45f2ceab094d01ef5ffd478e607"
 }
