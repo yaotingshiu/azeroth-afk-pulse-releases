@@ -1,14 +1,57 @@
 {
- "version": "1.2.1",
+ "version": "1.2.2",
  "notes": {
-  "zh-TW": "‧新增智慧釣魚，導入AI模型，並優化釣魚邏輯演算法。\n‧新增釣魚中即時成績（釣到、每小時）。\n‧優化自動登入與斷線重連，遊戲更新時會等待完成，不再中斷。\n‧優化斷線重連功能。\n‧新增「打包紀錄」，回報問題更方便。\n‧修復魚餌清單重開程式後消失的問題。\n‧修復角色輪替「跑完後」的問題。\n‧修復懸浮窗Bug。",
-  "zh-CN": "‧新增智能钓鱼，导入AI模型，并优化钓鱼逻辑算法。\n‧新增钓鱼中实时成绩（钓到、每小时）。\n‧优化自动登录与断线重连，游戏更新时会等待完成，不再中断。\n‧优化断线重连功能。\n‧新增「打包记录」，反馈问题更方便。\n‧修复鱼饵清单重开程序后消失的问题。\n‧修复角色轮替「跑完后」的问题。\n‧修复悬浮窗Bug。",
-  "EN": "‧New: smart fishing with an AI model, and an improved fishing logic.\n‧New: live fishing results while fishing (caught, per hour).\n‧Improved auto login and reconnect: a game update is waited on, nothing is interrupted.\n‧Improved reconnect.\n‧New: \"Pack logs\" makes reporting a problem easier.\n‧Fixed the lure lists disappearing after restarting the program.\n‧Fixed a character rotation issue after a round was finished.\n‧Fixed floating window bugs."
+  "zh-TW": "‧新增更新加速：多條下載線路，自動選擇最快、最穩線路，中國大陸使用者下載更快。\n‧新增帳號登入可依帳號設定是否輸入帳號名稱及等待秒數。\n‧優化選擇視窗的綠框，淺色模式也看得清楚。\n‧優化 Mac 更新程式後系統權限的提示。\n‧優化遊戲更新判斷邏輯。",
+  "zh-CN": "‧新增更新加速：多条下载线路，自动选择最快、最稳线路，中国大陆用户下载更快。\n‧新增账号登录可依账号设置是否输入账号名称及等待秒数。\n‧优化选择窗口的绿框，浅色模式也看得清楚。\n‧优化 Mac 更新程序后系统权限的提示。\n‧优化游戏更新判断逻辑。",
+  "EN": "‧New: faster updates - several download routes, the fastest and most stable one is chosen automatically; faster downloads in mainland China.\n‧New: account login can be set per account: whether to type the account name, and the waiting times.\n‧Improved the green frame on window choices, now easy to see in light mode too.\n‧Improved the Mac system permission notice after a program update.\n‧Improved how game updates are detected."
  },
+ "mirrors": [
+  {
+   "name": "ghfast.top",
+   "prefix": "https://ghfast.top/"
+  },
+  {
+   "name": "gh-proxy.com",
+   "prefix": "https://gh-proxy.com/"
+  },
+  {
+   "name": "cdn.gh-proxy.com",
+   "prefix": "https://cdn.gh-proxy.com/"
+  }
+ ],
  "mac": {
-  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.1/AzerothAFKPulse-mac.zip",
-  "sha256": "2c26aab8135b31bf71e405abbbe3e882cd1533c0f933b47c7f1ff3779935b7fe",
-  "size": 99948649
+  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.2/AzerothAFKPulse-mac.zip",
+  "sha256": "7901c9135f5fd6b840b215e6b9070d7fdafd898a308ab7ba452be0d8fe84c3bb",
+  "size": 99597845,
+  "pieces": {
+   "size": 4194304,
+   "sha256": [
+    "50ebcad0c7a90dd32db6b4776e4765d2b56a1d4f5b6937d09cd7ececd25428da",
+    "599f1185e3b302d22505ae5a9b1702521ddb35e20a2a7a2a537e17a28b58e2f7",
+    "2fc776ea5d946d1d1b03f943bf989d1e77ed0fce8399e62abf43737ff6cca1ff",
+    "6a8979ba9ba915b815efe5bbd797535a48e6cae519e3ed81a03e01b092d64d8f",
+    "ada278373963f1d24611adfaaa846692b0807ad758df78b9a59e167ee2986249",
+    "b0884ba858307368424621a70931e54b2768d6ab91bc83f9629577653fc8dd77",
+    "0a80a62e677db84b38b826d4a47adfb786ff777473ba792061221f1d4c15f4dc",
+    "e5884add8f3c5e01e75bca01efe40552b8aad2201033cc7052a831b6678f391d",
+    "4637387d26ae55901c5021045f0b22a9c558175673898b53b56c6844ff24208d",
+    "79abc32fd3cd9fe5c531d4025b6cbeecfb79b3b12c4defed74599cf2c88ccffc",
+    "4aa630482067d5eb280bb335a19e1c39198ebd20b138764af4fed3224b4563e0",
+    "29ecc3eaeae14c71ab06b6ef7ffa050f5e983da989bcb2ffd311fadc3f5dfdde",
+    "e58df5518eca35e498866a2f9385a7d97a0a3ce2c8efd5ee50c9da7ace15fd42",
+    "d8c0a032ee7bb873b150e328c46a50a5283ce262d623aaabc4be6e476b92b74e",
+    "0bacf38f3f08af2f07b8183cff5dc056ad93cdbf639219315b47e46052a8083a",
+    "eb3c07f65b534477b040fc4c6783eccc0fd6cc032c5b8f3e7e8cfd79e9241008",
+    "0478e8b353e3a67da562623804fd27c85987fb09f8b0d2c14c0f272c6a9c8d1b",
+    "d472ac8070883c26471cac796f4baf35a6d0a1276415216eb884cac6307163b4",
+    "eb04e8ae51138cc0921004a5ec43b9e23511aa299ddff7a631c1845854e9e3b5",
+    "6eb8d84d68cb8725f54f9886b2184c7a8a907e1d861f71595fab9a6a23918af1",
+    "1c8d1adf14d939aeaea2be8bb6d68705e62b09e289af689a47cc8f7fde5eaac1",
+    "10961d3ecfe807111a2ef295c1ec638308ae245caa15d19fd778fb997451ce4e",
+    "eb4f40727bb76f232ac463d45a6a9e27893c7d47389f8160f190081b0f722c47",
+    "3a8bbb36891c2d3ebf7acd0d736657f41fe1934e548e860426bdce7bd11ab5fe"
+   ]
+  }
  },
- "sig": "f39fcde1e079f79d12727fdc58f0943c1c720176d8cafb010fab9aecdb3865e2299a7a422ca03b664d899cee0cfdceab405144c6274d9fe0614593e35676b703"
+ "sig": "51ff44ff19f911b085232da1152dfe4b58f920bee4d8ac6b2e763a407e359dba559dea906265e807260b5a261322bce8fac9030b432f4b2f423fa7e24f05a00c"
 }
