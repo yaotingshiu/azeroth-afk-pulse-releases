@@ -38,7 +38,7 @@
 ## 介面截圖 / Screenshots
 
 <details>
-<summary>點擊展開 / Click to expand</summary>
+<summary>主程式截圖 - 點擊展開 / Program screenshots - Click to expand</summary>
 
 <br>
 
@@ -52,6 +52,22 @@
 <img src="screenshots/settings.png" width="640" alt="功能設定 / Settings"><br><sub>功能設定 / Settings</sub><br><br>
 <img src="screenshots/dark.png" width="640" alt="深色主題 / Dark theme"><br><sub>深色主題 / Dark theme</sub><br><br>
 <img src="screenshots/floating.png" width="105" alt="懸浮視窗 / Floating window"><br><sub>懸浮視窗 / Floating window</sub>
+</p>
+
+</details>
+
+<details>
+<summary>For U 插件截圖 - 點擊展開 / For U add-on screenshots - Click to expand</summary>
+
+<br>
+
+<p align="center">
+<img src="screenshots/addon_rotation.png" width="640" alt="角色輪替 / Character rotation"><br><sub>角色輪替 / Character rotation</sub><br><br>
+<img src="screenshots/addon_reward.png" width="640" alt="自動領獎 / Automatic reward"><br><sub>自動領獎 / Automatic reward</sub><br><br>
+<img src="screenshots/addon_loot.png" width="640" alt="拾取設定 / Loot settings"><br><sub>拾取設定 / Loot settings</sub><br><br>
+<img src="screenshots/addon_lootwin.png" width="236" alt="拾取紀錄視窗 / Loot record window"><br><sub>拾取紀錄視窗 / Loot record window</sub><br><br>
+<img src="screenshots/addon_hud.png" width="640" alt="狀態條 / Status bar"><br><sub>狀態條 / Status bar</sub><br><br>
+<img src="screenshots/addon_profile.png" width="640" alt="設定檔 / Profiles"><br><sub>設定檔 / Profiles</sub>
 </p>
 
 </details>
