@@ -1,19 +1,58 @@
 {
- "version": "1.2.1 U",
+ "version": "1.2.2 U",
  "notes": {
-  "zh-TW": "‧新增智慧釣魚，導入AI模型，並優化釣魚邏輯演算法。\n‧新增釣魚中即時成績（釣到、漏掉、每小時）。\n‧優化及修復插件自動領獎，戰鬥中也會領取，並設有多層保護，避免沒領到獎勵。\n‧新增插件浮標玩具欄位，魚餌最多 10 個。\n‧新增角色名稱備註與加入學到的角色。\n‧優化角色輪替，修復換錯角色的問題。\n‧優化自動登入與斷線重連，遊戲更新時會等待完成，不再中斷。\n‧優化斷線重連功能。\n‧新增「打包紀錄」，回報問題更方便。\n‧修復部分設定重開程式後沒有記住的問題。\n‧修復角色輪替「跑完後」的問題。\n‧修復懸浮窗Bug。",
-  "zh-CN": "‧新增智能钓鱼，导入AI模型，并优化钓鱼逻辑算法。\n‧新增钓鱼中实时成绩（钓到、漏掉、每小时）。\n‧优化及修复插件自动领奖，战斗中也会领取，并设有多层保护，避免没领到奖励。\n‧新增插件浮标玩具栏位，鱼饵最多 10 个。\n‧新增角色名称备注与加入学到的角色。\n‧优化角色轮替，修复换错角色的问题。\n‧优化自动登录与断线重连，游戏更新时会等待完成，不再中断。\n‧优化断线重连功能。\n‧新增「打包记录」，反馈问题更方便。\n‧修复部分设置重开程序后没有记住的问题。\n‧修复角色轮替「跑完后」的问题。\n‧修复悬浮窗Bug。",
-  "EN": "‧New: smart fishing with an AI model, and an improved fishing logic.\n‧New: live fishing results while fishing (caught, missed, per hour).\n‧Improved and fixed the add-on's reward claiming: it also claims in combat, with several safeguards so no reward is missed.\n‧New: a bobber toy slot in the add-on; up to 10 lures.\n‧New: notes on character names, and adding the characters learned.\n‧Improved character rotation; fixed switching to the wrong character.\n‧Improved auto login and reconnect: a game update is waited on, nothing is interrupted.\n‧Improved reconnect.\n‧New: \"Pack logs\" makes reporting a problem easier.\n‧Fixed some settings not being remembered after restarting the program.\n‧Fixed a character rotation issue after a round was finished.\n‧Fixed floating window bugs."
+  "zh-TW": "‧新增插件拾取功能：釣魚拾取與一般拾取分開設定，並有拾取視窗與拾取紀錄。\n‧新增插件設定檔：每隻角色各自設定，可共用、複製、重置，並可導出／導入配置文件。\n‧新增狀態條至 10 種樣式，可設定未填滿部分的底色。\n‧新增插件武器依專精分開設定。\n‧新增更新加速：多條下載線路，自動選擇最快、最穩線路，中國大陸使用者下載更快。\n‧新增帳號登入可依帳號設定是否輸入帳號名稱及等待秒數。\n‧優化U服自動登入邏輯。\n‧修復角色輪替：中途停止的切換不會算成已完成；沒領到獎勵的角色，一輪結束時會詢問是否補完。\n‧調整插件介面排版、分類。\n‧新增副本翻譯，隊伍搜尋器(大陸稱集合石)內為翻譯名稱中文化。(支援繁中、簡中)\n‧優化選擇視窗的綠框，淺色模式也看得清楚。\n‧優化 Mac 更新程式後系統權限的提示。\n‧優化遊戲更新判斷邏輯。",
+  "zh-CN": "‧新增插件拾取功能：钓鱼拾取与一般拾取分开设置，并有拾取窗口与拾取记录。\n‧新增插件配置文件：每个角色各自设置，可共用、复制、重置，并可导出／导入配置文件。\n‧新增状态条至 10 种样式，可设置未填满部分的底色。\n‧新增插件武器依专精分开设置。\n‧新增更新加速：多条下载线路，自动选择最快、最稳线路，中国大陆用户下载更快。\n‧新增账号登录可依账号设置是否输入账号名称及等待秒数。\n‧优化U服自动登录逻辑。\n‧修复角色轮替：中途停止的切换不会算成已完成；没领到奖励的角色，一轮结束时会询问是否补完。\n‧调整插件界面排版、分类。\n‧新增副本翻译，集合石内的副本名称中文化。(支持繁中、简中)\n‧优化选择窗口的绿框，浅色模式也看得清楚。\n‧优化 Mac 更新程序后系统权限的提示。\n‧优化游戏更新判断逻辑。",
+  "EN": "‧New: add-on looting - fishing loot and normal loot are set separately, with a loot window and loot records.\n‧New: add-on profiles - each character has its own settings; profiles can be shared, copied and reset, and exported / imported.\n‧New: the status bar now has 10 styles, and a colour can be set for the unfilled part.\n‧New: add-on weapons are set per specialization.\n‧New: faster updates - several download routes, the fastest and most stable one is chosen automatically; faster downloads in mainland China.\n‧New: account login can be set per account: whether to type the account name, and the waiting times.\n‧Improved the U server auto login.\n‧Fixed character rotation: a switch stopped midway no longer counts as done; characters without their reward are offered again at the end of a round.\n‧Reworked the add-on's layout and sections.\n‧New: dungeon name translation - dungeon names in the Group Finder are shown in Chinese (Traditional and Simplified).\n‧Improved the green frame on window choices, now easy to see in light mode too.\n‧Improved the Mac system permission notice after a program update.\n‧Improved how game updates are detected."
  },
+ "mirrors": [
+  {
+   "name": "ghfast.top",
+   "prefix": "https://ghfast.top/"
+  },
+  {
+   "name": "gh-proxy.com",
+   "prefix": "https://gh-proxy.com/"
+  },
+  {
+   "name": "cdn.gh-proxy.com",
+   "prefix": "https://cdn.gh-proxy.com/"
+  }
+ ],
  "windows": {
-  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.1/AzerothAFKPulse-for-U-Setup.exe",
-  "sha256": "db7de28ae2d7597add3ed21ed757fa193be5a84f0cb41a683ac4aa7dbb24a2af",
-  "size": 105370624
+  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.2/AzerothAFKPulse-for-U-Setup.exe",
+  "sha256": "d43221ca8918b422d837104c69007df0bc2436c07ec04e13aef1876107527a57",
+  "size": 104819712,
+  "pieces": {
+   "size": 4194304,
+   "sha256": [
+    "ec4027562c15cbb9e88675d4ad6aa56a9ea744cf57be12a19ddbec0135554152",
+    "0673914d37e903264eecf0ce38603df260a462c33c3ea68461e8825be9fb6308",
+    "2e3b067ccc621a6852a2c26ce544d7ec3fbb188c351cf525ffe6969affb75e76",
+    "d1b8994d8e3361b312b17f2a3dcb3bb85f547858236dd0a8b0b30003f0bc2139",
+    "42e49f9c74c259847ad338d9f6aa6634165d3c31a8abeee897a9370d23cc13a1",
+    "68ffc8494eb1c9d2c08c441854799b8af1adae8a981614afea59703dca441be1",
+    "578908ff89ff2a022c499cb581efd7e5a641c0adc49b4d3be1e6abebc8d858ae",
+    "becebbdca6abd49f5bfb7782ae845240e75c55e42dd1978855ee971a5170f923",
+    "e7a81d59614d527b3e1433253fd1a073b28e6e25db841446e24bb53e173aaaf3",
+    "b363588c36700c3bff6184fe5eacd30b8ab06b5f137e78ee0e9261f8b7298c83",
+    "53c7813c163cd5e7adf6eb12934bdad014d6a7c58d293dd1917d0dadfea93e03",
+    "4a942ba208484193bcc5e6022aeb4aa199f675c881b12923ca35423cc15920e2",
+    "b864a5fd93a471a6486c617658b99ce932e1cc896e1352384a16aeaa500a08c1",
+    "1b157b3553311f327d6b8bce06d7875b963b4daa36746b8f6f38d00c59b45016",
+    "337c1090ce5b3f99b743dbe5bdc64539b2e20ef1e46907fd1630887b2d3caf92",
+    "1273843a30d9949dda2fcec0701c9ec0f48e297bbee3dad457ce6b450d1a7e9a",
+    "dd56323addcec5e045f7aa01381cbe74035e9ba717d75bb0cfe7639e08f181e1",
+    "e846611eef27eb94182ff6ee5dc50b27069d398fb7fa582015c7e415566b61db",
+    "c0337d7c01658fce669ea941b37a5b7e0d2c9d08c81bbb19373a947ae5464dc4",
+    "07a36162ebc906a2eb888895534258fa6078414574358c1cceefa35c26a98f6a",
+    "bd86924ed620594d6cedb869d626db757297580c91217ebcc1052dcff1d7a4df",
+    "46e372b8c7442b59d119237106ebe597b3d13ea15a15744a81dd186cd6fa4881",
+    "282149553f5c63394f828e0822f6087c8f59402043951b7ad0d8beaddb279797",
+    "f12a05f27bf1981235ad9ba4653780f45bd6e7afa071492fc9ed3a95fc67da3f",
+    "7da63af92c3d6eb391aae0be21f4ef8ba61bb6c7b13a7425d0f6451d86478cf0"
+   ]
+  }
  },
- "mac": {
-  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.1/AzerothAFKPulse-for-U-mac.zip",
-  "sha256": "1c2d2fab89a6153ac35ff8c30002044c3e2215e7826b6a07d2a8748f7226f46a",
-  "size": 103489885
- },
- "sig": "7f7d0d421dbf8790971b7532dd67d58d68c1ccd96ec3b07827f22772394b068318d61e85e22783e2a417198688a17ad3ba85cf6f326ecc61a7160e454ec0bc05"
+ "sig": "44a373ae91734ef11b65cf7b8c68b06afc03ce2b87fa646b72296f9feaf6dee59165c121ba6f3805a8e9fcc84f31d374d23c5a63d5e812c8770d64cedc79c600"
 }
