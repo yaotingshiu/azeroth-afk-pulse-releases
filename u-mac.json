@@ -1,14 +1,58 @@
 {
- "version": "1.2.1 U",
+ "version": "1.2.2 U",
  "notes": {
-  "zh-TW": "‧新增智慧釣魚，導入AI模型，並優化釣魚邏輯演算法。\n‧新增釣魚中即時成績（釣到、漏掉、每小時）。\n‧優化及修復插件自動領獎，戰鬥中也會領取，並設有多層保護，避免沒領到獎勵。\n‧新增插件浮標玩具欄位，魚餌最多 10 個。\n‧新增角色名稱備註與加入學到的角色。\n‧優化角色輪替，修復換錯角色的問題。\n‧優化自動登入與斷線重連，遊戲更新時會等待完成，不再中斷。\n‧優化斷線重連功能。\n‧新增「打包紀錄」，回報問題更方便。\n‧修復部分設定重開程式後沒有記住的問題。\n‧修復角色輪替「跑完後」的問題。\n‧修復懸浮窗Bug。",
-  "zh-CN": "‧新增智能钓鱼，导入AI模型，并优化钓鱼逻辑算法。\n‧新增钓鱼中实时成绩（钓到、漏掉、每小时）。\n‧优化及修复插件自动领奖，战斗中也会领取，并设有多层保护，避免没领到奖励。\n‧新增插件浮标玩具栏位，鱼饵最多 10 个。\n‧新增角色名称备注与加入学到的角色。\n‧优化角色轮替，修复换错角色的问题。\n‧优化自动登录与断线重连，游戏更新时会等待完成，不再中断。\n‧优化断线重连功能。\n‧新增「打包记录」，反馈问题更方便。\n‧修复部分设置重开程序后没有记住的问题。\n‧修复角色轮替「跑完后」的问题。\n‧修复悬浮窗Bug。",
-  "EN": "‧New: smart fishing with an AI model, and an improved fishing logic.\n‧New: live fishing results while fishing (caught, missed, per hour).\n‧Improved and fixed the add-on's reward claiming: it also claims in combat, with several safeguards so no reward is missed.\n‧New: a bobber toy slot in the add-on; up to 10 lures.\n‧New: notes on character names, and adding the characters learned.\n‧Improved character rotation; fixed switching to the wrong character.\n‧Improved auto login and reconnect: a game update is waited on, nothing is interrupted.\n‧Improved reconnect.\n‧New: \"Pack logs\" makes reporting a problem easier.\n‧Fixed some settings not being remembered after restarting the program.\n‧Fixed a character rotation issue after a round was finished.\n‧Fixed floating window bugs."
+  "zh-TW": "‧新增插件拾取功能：釣魚拾取與一般拾取分開設定，並有拾取視窗與拾取紀錄。\n‧新增插件設定檔：每隻角色各自設定，可共用、複製、重置，並可導出／導入配置文件。\n‧新增狀態條至 10 種樣式，可設定未填滿部分的底色。\n‧新增插件武器依專精分開設定。\n‧新增更新加速：多條下載線路，自動選擇最快、最穩線路，中國大陸使用者下載更快。\n‧新增帳號登入可依帳號設定是否輸入帳號名稱及等待秒數。\n‧優化U服自動登入邏輯。\n‧修復角色輪替：中途停止的切換不會算成已完成；沒領到獎勵的角色，一輪結束時會詢問是否補完。\n‧調整插件介面排版、分類。\n‧新增副本翻譯，隊伍搜尋器(大陸稱集合石)內為翻譯名稱中文化。(支援繁中、簡中)\n‧優化選擇視窗的綠框，淺色模式也看得清楚。\n‧優化 Mac 更新程式後系統權限的提示。\n‧優化遊戲更新判斷邏輯。",
+  "zh-CN": "‧新增插件拾取功能：钓鱼拾取与一般拾取分开设置，并有拾取窗口与拾取记录。\n‧新增插件配置文件：每个角色各自设置，可共用、复制、重置，并可导出／导入配置文件。\n‧新增状态条至 10 种样式，可设置未填满部分的底色。\n‧新增插件武器依专精分开设置。\n‧新增更新加速：多条下载线路，自动选择最快、最稳线路，中国大陆用户下载更快。\n‧新增账号登录可依账号设置是否输入账号名称及等待秒数。\n‧优化U服自动登录逻辑。\n‧修复角色轮替：中途停止的切换不会算成已完成；没领到奖励的角色，一轮结束时会询问是否补完。\n‧调整插件界面排版、分类。\n‧新增副本翻译，集合石内的副本名称中文化。(支持繁中、简中)\n‧优化选择窗口的绿框，浅色模式也看得清楚。\n‧优化 Mac 更新程序后系统权限的提示。\n‧优化游戏更新判断逻辑。",
+  "EN": "‧New: add-on looting - fishing loot and normal loot are set separately, with a loot window and loot records.\n‧New: add-on profiles - each character has its own settings; profiles can be shared, copied and reset, and exported / imported.\n‧New: the status bar now has 10 styles, and a colour can be set for the unfilled part.\n‧New: add-on weapons are set per specialization.\n‧New: faster updates - several download routes, the fastest and most stable one is chosen automatically; faster downloads in mainland China.\n‧New: account login can be set per account: whether to type the account name, and the waiting times.\n‧Improved the U server auto login.\n‧Fixed character rotation: a switch stopped midway no longer counts as done; characters without their reward are offered again at the end of a round.\n‧Reworked the add-on's layout and sections.\n‧New: dungeon name translation - dungeon names in the Group Finder are shown in Chinese (Traditional and Simplified).\n‧Improved the green frame on window choices, now easy to see in light mode too.\n‧Improved the Mac system permission notice after a program update.\n‧Improved how game updates are detected."
  },
+ "mirrors": [
+  {
+   "name": "ghfast.top",
+   "prefix": "https://ghfast.top/"
+  },
+  {
+   "name": "gh-proxy.com",
+   "prefix": "https://gh-proxy.com/"
+  },
+  {
+   "name": "cdn.gh-proxy.com",
+   "prefix": "https://cdn.gh-proxy.com/"
+  }
+ ],
  "mac": {
-  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.1/AzerothAFKPulse-for-U-mac.zip",
-  "sha256": "1c2d2fab89a6153ac35ff8c30002044c3e2215e7826b6a07d2a8748f7226f46a",
-  "size": 103489885
+  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.2/AzerothAFKPulse-for-U-mac.zip",
+  "sha256": "2b75c24a0e134d5b3e48bd5b0f62d338881ceff962cf7f0260d1b8c82e98b025",
+  "size": 103183966,
+  "pieces": {
+   "size": 4194304,
+   "sha256": [
+    "dbdb718838f02f10a344311abb6203c86c6e2c4550997b9b24224e67432819d1",
+    "c101452901f67911c3cfceccecaec76dff5f7d96c732f8880c391d7bc331a901",
+    "df2e9b0294bd21cb5073f1789a44c0ed3b16ec8a139b0d72fac6fe394f57e3e8",
+    "2f4e82bcd2c1a34945a033b1757be46da4940427991718a7fc5c0ee120724940",
+    "cee585dc96e6d5cecdf9b16db9134d02885b5349eee2d4fe6251dd63e9e02bd9",
+    "d567d06fff4a1ed3370db6453bde7265b5fd3c761b2d7507be7d8895a734bc73",
+    "f4f9480d5bd607e2e761b2bb94fafbc9f941b81fa550b41f9cf94b32e599f1b0",
+    "4cb8d78cd39317eb8ede9e5658b4fc84752bf6dd60b19216725d2354adddd39a",
+    "0e3e477383074f94e3ea021ea2124169906a5d535aee90581b6bce728595c764",
+    "5e659b934ebf5d12e0e96542cc476269e4a7832a0355bfd6b11080c243de1368",
+    "8e9b1a1e3746a4a6cc5929ddedb838889ca5f9775737bc5c0f74455d2b465cad",
+    "4f4fe5354f841aee029314c5bb089c6df8caabb6c0625b14c76e6e88252b02df",
+    "edc4409b6ce6811269c44c2bda1a5a21fb0633efd8669316264671a8258e75d0",
+    "fae1528f674a2dac4d47c36fbf473766c80e2838099d3c6e6e78a84b90912913",
+    "d5026df48d5f82c44db9dc8e8b6dcbeca7ea026f7989fc8a3a5288ee6e3ffdd7",
+    "65299d305b19528d1d43170631f7a68fe3a8d2a4ab6846d2790e19939b664c85",
+    "3316774d2ff219b60f20a960f90b29b4b03f7d784420ef44ed6cc40809d836f5",
+    "ff0a7f35c922a07c58379da4534f66cce9f8ef1279412dde9be227fa49ef132e",
+    "0fb09119377c8d3244ead8070d840ba08f2f171669f85b35ab68122d9dcf9eed",
+    "c14f35e5229dab5ad17fdb2befad8103467a4773c19b50d0fdd40a8412536040",
+    "b2daeae1685816668cc10307e9a5df37ad4de670d445a8da940fc1441dba76eb",
+    "1408c0a05ca769e4a97e5c08eba6ebb87ba60c998966af58514c2f5f5bdeec25",
+    "82ec3c79990e1bd1ae56c5d724b595208e8ef123c3ff9029ff3b0b7de9aaf7f9",
+    "0b8a71b661337d45d346f42a4bfbee8aaf39be6e79dffa7f49e53b4a7773a659",
+    "0e1a6e841f2f8106a4d02fb237bc9f1864cbccc94a34f25b814405e728868ab8"
+   ]
+  }
  },
- "sig": "6601133267f2ac41bd6d8e0db8f6b24659ea30146b48cc0c3e9c64ecfe318c8c50641c7895fcf69bf42ddd4ea63ff1ec52b7960ed78e96e1c239ac5615fbdc09"
+ "sig": "049b77188c5a23c4949fdecf8bcebea88216f89d199ddcfdb44fe935a0eca03422fb250b3679111fe1cd296314e82bedc24befb3ebc80f8c2c03df17e3013e0f"
 }
