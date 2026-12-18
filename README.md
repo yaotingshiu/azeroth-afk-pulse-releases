@@ -27,9 +27,14 @@
 > 不是 U 服（7.3.5）玩家請斟酌下載。for U 版本專為 U 服設計，不保證可在所有 7.3.5 版本上運行。<br>
 > If you do not play on the U server (7.3.5), please consider carefully before downloading the for U edition.
 
-> **1.0.1（含）以前的版本可能無法正常收到更新通知，請到本頁重新下載並安裝最新版本；重新安裝不會清除你的設定與紀錄。**<br>
-> 1.0.1 及以前的版本可能无法正常收到更新通知，请到本页重新下载并安装最新版本；重新安装不会清除你的设置与记录。<br>
-> Versions 1.0.1 and earlier may not receive the update notice. Please download and install the latest version from this page; reinstalling keeps your settings and records.
+> [!TIP]
+> **for U 版已經包含一般版的全部功能。** 安裝後預設是一般模式，用起來跟一般版一樣；到「設定 → U 模式」打開「啟用 U 模式」，才會使用 U 服專用的功能（遊戲內插件、用伺服器掛機時間輪替角色、自動領獎等）。<br>
+> for U 版已经包含一般版的全部功能。安装后默认是一般模式，用起来跟一般版一样；到「设置 → U 模式」打开「启用 U 模式」，才会使用 U 服专用的功能（游戏内插件、用服务器挂机时间轮替角色、自动领奖等）。<br>
+> The for U edition includes every feature of the general edition. It starts in normal mode and works just like the general edition; turn on "Enable U mode" under Settings → U mode to use the U server features (in-game add-on, character rotation by the server's AFK time, automatic reward claim).
+
+> **建議直接下載最新版本，修正最多、問題最少；重新安裝不會清除你的設定與紀錄。**<br>
+> 建议直接下载最新版本，修正最多、问题最少；重新安装不会清除你的设置与记录。<br>
+> We recommend downloading the latest version: it has the most fixes and the fewest problems. Reinstalling keeps your settings and records.
 
 所有版本請見 [Releases](https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases) / All versions are under Releases.
 
