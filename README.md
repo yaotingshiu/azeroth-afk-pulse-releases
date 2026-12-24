@@ -50,9 +50,11 @@
 <img src="screenshots/rotation.png" width="640" alt="角色輪替設定 / Character rotation"><br><sub>角色輪替設定 / Character rotation</sub><br><br>
 <img src="screenshots/login.png" width="640" alt="帳號登入 / Login"><br><sub>帳號登入 / Login</sub><br><br>
 <img src="screenshots/reconnect.png" width="640" alt="斷線重連 / Reconnect"><br><sub>斷線重連 / Reconnect</sub><br><br>
-<img src="screenshots/fishing.png" width="640" alt="自動釣魚 / Fishing"><br><sub>自動釣魚 / Fishing</sub><br><br>
+<img src="screenshots/fishing.png" width="640" alt="單視窗釣魚 / Single window fishing"><br><sub>單視窗釣魚 / Single window fishing</sub><br><br>
+<img src="screenshots/fishing_bg.png" width="640" alt="背景多開釣魚 / Background fishing"><br><sub>背景多開釣魚 / Background fishing</sub><br><br>
 <img src="screenshots/alerts.png" width="640" alt="手機通知 / Phone alerts"><br><sub>手機通知 / Phone alerts</sub><br><br>
-<img src="screenshots/settings.png" width="640" alt="功能設定 / Settings"><br><sub>功能設定 / Settings</sub><br><br>
+<img src="screenshots/settings.png" width="640" alt="設定 / Settings"><br><sub>設定 / Settings</sub><br><br>
+<img src="screenshots/selfcheck.png" width="640" alt="自我檢查 / Self-check"><br><sub>自我檢查 / Self-check</sub><br><br>
 <img src="screenshots/dark.png" width="640" alt="深色主題 / Dark theme"><br><sub>深色主題 / Dark theme</sub><br><br>
 <img src="screenshots/floating.png" width="105" alt="懸浮視窗 / Floating window"><br><sub>懸浮視窗 / Floating window</sub>
 </p>
@@ -68,7 +70,7 @@
 <img src="screenshots/addon_rotation.png" width="640" alt="角色輪替 / Character rotation"><br><sub>角色輪替 / Character rotation</sub><br><br>
 <img src="screenshots/addon_reward.png" width="640" alt="自動領獎 / Automatic reward"><br><sub>自動領獎 / Automatic reward</sub><br><br>
 <img src="screenshots/addon_loot.png" width="640" alt="拾取設定 / Loot settings"><br><sub>拾取設定 / Loot settings</sub><br><br>
-<img src="screenshots/addon_lootwin.png" width="236" alt="拾取紀錄視窗 / Loot record window"><br><sub>拾取紀錄視窗 / Loot record window</sub><br><br>
+<img src="screenshots/addon_lootwin.png" width="250" alt="拾取紀錄視窗 / Loot record window"><br><sub>拾取紀錄視窗 / Loot record window</sub><br><br>
 <img src="screenshots/addon_hud.png" width="640" alt="狀態條 / Status bar"><br><sub>狀態條 / Status bar</sub><br><br>
 <img src="screenshots/addon_profile.png" width="640" alt="設定檔 / Profiles"><br><sub>設定檔 / Profiles</sub>
 </p>
@@ -93,6 +95,7 @@ Azeroth AFK Pulse 是一款專為《魔獸世界》設計的掛機與釣魚工�
 - **自動切換角色**：依照你排好的角色清單，時間到就自動換下一個角色；多個視窗可以同時各自輪替。
 - **手機通知（ntfy）**：斷線、恢復連線、換角色、任務開始與結束等狀況即時推送到手機，人不在電腦前也能掌握掛機狀態。
 - **智慧釣魚**：程式自己找浮標、在魚咬鉤時收竿，不用截圖，換浮標也找得到；釣魚中即時顯示釣到幾條、每小時幾條。
+- **背景多開釣魚**：可以同時釣好幾個遊戲視窗，遊戲被其他視窗蓋住也能釣，你可以照常使用電腦。
 - **不侵入遊戲**：不讀寫遊戲記憶體、不注入程式碼，只靠畫面辨識與模擬鍵盤滑鼠運作（見下方「運作原理」）。
 
 ### 兩個版本
@@ -118,14 +121,15 @@ for U 版會另外安裝一個遊戲插件，使用的是遊戲官方開放的�
 
 - **帳號登入**：儲存多組帳號，一鍵自動登入，可同時開啟多個遊戲視窗；每個帳號可設定登入時是否也輸入帳號名稱，以及等待的秒數。
 - **斷線自動重連**：偵測到斷線後自動重新登入，回到原本的角色繼續掛機。遊戲有更新時會等更新完成再繼續，不會中斷。
-- **自動掛機**：提供循環、定時與角色輪替三種方式，每個遊戲視窗各自設定，可在背景執行。
+- **自動掛機**：提供連續、定時與角色輪替三種方式，每個遊戲視窗各自設定，可在背景執行。
 - **角色輪替掛機**：每個遊戲視窗可依清單輪流掛不同角色；同一個視窗內輪替的是同一個帳號、同一個伺服器的角色。多個視窗可以同時各自輪替。
-- **自動釣魚**：有兩種方式。「智慧釣魚」（預設）由程式自己找浮標，內建的 AI 模型在你的電腦上判斷哪個是浮標，不用截圖，換浮標也找得到；「截圖釣魚」依你截取的浮標圖片找浮標。釣魚中會即時顯示釣到、每小時的數量與釣了多久。
+- **自動釣魚**：分成「單視窗釣魚」與「背景多開釣魚」。單視窗釣魚一次釣一個視窗，比較省效能、也比較穩定，建議使用；背景多開釣魚可以同時釣好幾個視窗。兩種都能用「智慧釣魚」或「截圖釣魚」。「智慧釣魚」（預設）由程式自己找浮標，內建的 AI 模型在你的電腦上判斷哪個是浮標，不用截圖，換浮標也找得到；「截圖釣魚」依你截取的浮標圖片找浮標。釣魚中會即時顯示釣到、每小時的數量與釣了多久。智慧釣魚一直找不到浮標時，可以改用截圖釣魚。
+- **自我檢查**：一鍵檢查遊戲資料夾、快捷鍵、手機通知等設定是否正常，有問題可以直接帶你到要改的地方。
 - **打木樁**：讓一個或多個遊戲視窗照順序自動按技能鍵，可自訂按鍵順序、次數與等待秒數，並設定結束條件；掛機中的視窗也能打木樁，打完繼續掛機。也可以直接錄製你在遊戲裡打的一輪，自動排好按鍵（僅支援鍵盤）。
 - **排程**：到了設定的時間自動開啟遊戲、登入並開始掛機或打木樁，可每週重複或只執行一次。
 - **手機通知**：斷線、恢復連線、換角色、任務開始與結束等狀況，即時推送到手機。
 - **懸浮視窗**：不開啟主視窗也能查看與控制目前的任務。
-- **問題回報**：「功能設定」最下方的「打包紀錄」會把記錄檔打包成一個壓縮檔存到你的電腦，由你自己傳給開發者；不含密碼。
+- **問題回報**：「設定 → 更新與資料」的「打包紀錄」會把記錄檔打包成一個壓縮檔存到你的電腦，由你自己傳給開發者；不含密碼。
 - **for U 版專屬**：搭配專用遊戲插件，依伺服器記錄的掛機時間換角色，達標後自動領取獎勵；U 模式的視窗、帳號與主程式會標示「U」，一眼就能分辨插件是否已連上。
 - 介面支援繁體中文、简体中文與 English，並提供淺色與深色主題。
 
@@ -133,21 +137,21 @@ for U 版會另外安裝一個遊戲插件，使用的是遊戲官方開放的�
 
 為了遵守不侵入遊戲的原則，釣魚只靠影像辨識與控制鍵盤滑鼠完成，因此：
 
-- 同一時間只能有**一個**遊戲視窗釣魚。
-- 釣魚中的遊戲視窗必須保持在**前景**，無法在背景執行。
+- **單視窗釣魚**：一次只能釣一個遊戲視窗，遊戲必須保持在最前面。
+- **背景多開釣魚**：遊戲可以被其他視窗蓋住，但不能縮到最小；Mac 也不能放到別的桌面。收竿時遊戲視窗可能會閃一下、滑鼠頓一下，都是正常的；一直按著滑鼠鍵會影響收竿。開越多視窗，電腦負擔越大，也不建議同時玩其他要用到滑鼠的遊戲。
 - 釣魚與打木樁不能同時進行。
 
 ## for U 版遊戲插件
 
 for U 版附帶一個專用的遊戲插件「Azeroth AFK Pulse for U」，由程式自動安裝與更新，不需要自己下載。插件與程式即時連動，讓 U 服的掛機更省事：
 
-- **今日掛機進度**：在遊戲畫面上以狀態條顯示伺服器記錄的今日掛機時間、距離達標還有多久，以及獎勵是否已領取。狀態條有 10 種樣式，可以拖動、縮放與鎖定，並可調整顏色、透明度與未填滿部分的底色。
+- **今日掛機進度**：在遊戲畫面上以狀態條顯示伺服器記錄的今日掛機時間、距離達標還有多久，以及獎勵是否已領取。狀態條有 10 種樣式，可以拖動、縮放與鎖定，每種樣式可以各自調整顏色，也能調整透明度與未填滿部分的底色。
 - **自動領取獎勵**：掛機時間達標後自動領取獎勵（戰鬥中也會領取），可選擇不顯示獎勵視窗、在背景領取。可查看本週簽到天數、獎勵內容與各角色的領取紀錄；有錯過的天數時，可以在插件內補簽。
 - **依伺服器時間換角色**：每個角色可以設定自己的目標分鐘數（預設掛滿 120 分），達標後由程式自動換下一個角色。如果時間到時你正在打字、操作角色，或在副本、隊伍中，插件會先詢問你要現在換還是稍後再換，不會直接打斷你；伺服器換日時你正在玩，也會先詢問。
 - **遊戲內管理輪替清單**：在遊戲內就能查看與調整輪替順序（拖動排序）、加入或移除角色、暫停輪替，或立即換下一個角色；修改約 2 秒就會同步到程式。
 - **自動功能**（全部預設關閉，勾選後立即生效）：開商人時自動修裝、自動賣灰色物品；競技場／戰場結束自動離開；自動確認隨機隊伍職責、自動回應準備確認；自動拒絕決鬥、自動接受復活、自動跳過過場動畫。
-- **釣魚功能**：釣魚時由插件自動換上釣魚神器並拋竿（停止後換回原本的武器，可依專精各自設定），快捷列不用另外放釣魚技能；自動上魚餌（在插件的「釣魚」分頁選擇，最多 10 個），也可以放一個浮標玩具，拋竿前先換好浮標外觀；背包快滿時自動使用神兵之力物品；手上拿著釣竿時，快速按兩下右鍵也能拋竿。
-- **拾取功能**：釣魚拾取與一般拾取分開設定，可以全部拾取、只拾取名單內或排除名單內的物品，也可依種類（武器、護甲、寶箱等）與品質設定「一定拾取」；傳奇鑰石一定會拾取。另有拾取視窗與拾取紀錄。
+- **釣魚功能**：釣魚時由插件自動換上釣魚神器並拋竿（停止後換回原本的武器，可依專精各自設定），快捷列不用另外放釣魚技能；自動上魚餌（在插件的「釣魚」分頁選擇，最多 10 個），也可以放一個浮標玩具，拋竿前先換好浮標外觀；背包快滿時自動使用神兵之力物品；手上拿著釣竿時，快速按兩下右鍵也能拋竿。釣魚時可以自動拒絕組隊、決鬥、公會邀請、交易與寵物對戰（預設關閉）。
+- **拾取功能**：釣魚拾取與一般拾取分開設定，可以全部拾取、只拾取名單內或排除名單內的物品，也可依種類（武器、護甲、寶箱等）與品質設定「一定拾取」；傳奇鑰石一定會拾取。另有拾取視窗；拾取紀錄依角色分開，可依帳號或角色刪除。
 - **設定檔**：每隻角色各自保存插件設定，也可以多隻角色共用同一份；可新建、複製、重置設定檔，並能導出成一串文字分享給別人，或貼上別人的文字導入。
 - **副本名稱中文化**：中文遊戲中，隊伍搜尋器（集合石）裡的英文副本名稱會顯示為中文（支援繁中、簡中）。
 - **小地圖按鈕**：從小地圖按鈕，或遊戲的「介面 → 插件」開啟插件設定。
@@ -197,15 +201,15 @@ Releases 中的 `…-mac.zip` 是程式自動更新用的檔案，不需要手�
 
 > 1.0.1（含）以前的版本可能無法正常收到更新通知，請到本頁重新下載並安裝最新版本；重新安裝不會清除你的設定與紀錄。
 
-- 也可以到「功能設定 → 更新」手動檢查。
+- 也可以到「設定 → 更新與資料 → 更新」手動檢查。
 - 更新檔都經過數位簽章驗證，驗證不通過的檔案不會被安裝。
 - 更新失敗時會自動退回原本的版本。
 - 下載時同時使用多條下載線路，自動選擇最快、最穩的線路；下載中斷後，下次會接著下載。
 
 ## 解除安裝
 
-- **Windows**：程式內「功能設定 → 資料 → 解除安裝」，或 Windows 的「設定 → 應用程式」。
-- **macOS**：程式內「功能設定 → 資料 → 解除安裝」。
+- **Windows**：程式內「設定 → 更新與資料 → 資料 → 解除安裝」，或 Windows 的「設定 → 應用程式」。
+- **macOS**：程式內「設定 → 更新與資料 → 資料 → 解除安裝」。
 
 解除安裝時可以選擇是否一併刪除設定與紀錄，以及是否移除遊戲插件（for U 版）。
 
@@ -221,10 +225,10 @@ Releases 中的 `…-mac.zip` 是程式自動更新用的檔案，不需要手�
 ## 常見問題
 
 **遊戲收不到按鍵？**
-Windows 請確認程式以系統管理員身分執行（預設即是），並在「功能設定」選擇正確的遊戲。Mac 請確認已允許「輔助使用」、「輸入監控」與「螢幕錄製」。
+Windows 請確認程式以系統管理員身分執行（預設即是），並在「設定」選擇正確的遊戲。Mac 請確認已允許「輔助使用」、「輸入監控」與「螢幕錄製」。
 
 **清單裡找不到遊戲視窗？**
-到「功能設定 → 啟動與進階 → 自訂進程」，加入遊戲的處理程序名稱（不含 .exe）。
+到「設定 → 啟動與進階 → 自訂進程」，加入遊戲的處理程序名稱（不含 .exe）。
 
 **防毒軟體顯示警告，或判定有風險？**
 這是這類工具常見的誤判。防毒軟體多半依程式的「行為」判斷風險，而本程式為了完成掛機與釣魚，必須做下列這些動作，剛好都是防毒軟體會特別留意的：
@@ -239,7 +243,7 @@ Windows 請確認程式以系統管理員身分執行（預設即是），並在
 
 此外，本程式使用 Nuitka 將 Python 程式碼編譯成執行檔，這種方式產生的檔案結構與一般程式不同，部分防毒軟體的啟發式掃描容易將其列為可疑；加上程式未使用商業程式碼簽章憑證，且是剛發布、下載量還不多的新程式，也會讓 Windows SmartScreen 等機制提高警示。
 
-作者保證：本程式不含任何病毒、木馬或惡意程式碼，也不會竊取或上傳你的帳號密碼與任何個人資料（詳見「隱私權政策」）。程式的更新也只來自本頁：程式讀取本頁的 `u.json`／`general.json` 取得最新版本資訊，並只從本頁的 Releases 下載更新檔；每個檔案都經過數位簽章驗證，被竄改過的檔案不會被安裝。
+作者保證：本程式不含任何病毒、木馬或惡意程式碼，也不會竊取或上傳你的帳號密碼與任何個人資料（詳見「隱私權政策」）。程式的更新檔由本頁發佈：程式讀取本頁的版本資訊，讀不到時改用 jsDelivr 鏡像；下載時除了 GitHub，也會同時經由公開的 GitHub 下載加速站取得同一個檔案。不論從哪條線路下載，都經過數位簽章驗證，被竄改過的檔案不會被安裝。
 
 如果防毒軟體攔截了本程式，可以將程式的安裝資料夾加入防毒軟體的排除清單。安全與否最終仍應以你自己的判斷為準；若你對此有任何疑慮，建議不要下載或安裝本程式。
 
@@ -264,6 +268,7 @@ Azeroth AFK Pulse 是一款专为《魔兽世界》设计的挂机与钓鱼工�
 - **自动切换角色**：依照你排好的角色清单，时间到就自动换下一个角色；多个窗口可以同时各自轮替。
 - **手机通知（ntfy）**：断线、恢复连接、换角色、任务开始与结束等状况即时推送到手机，人不在电脑前也能掌握挂机状态。
 - **智能钓鱼**：程序自己找浮标、在鱼咬钩时收竿，不用截图，换浮标也找得到；钓鱼中实时显示钓到几条、每小时几条。
+- **后台多开钓鱼**：可以同时钓好几个游戏窗口，游戏被其他窗口盖住也能钓，你可以照常使用电脑。
 - **不侵入游戏**：不读写游戏内存、不注入代码，只靠画面辨识与模拟键盘鼠标运作（见下方「运作原理」）。
 
 ### 两个版本
@@ -289,14 +294,15 @@ for U 版会另外安装一个游戏插件，使用的是游戏官方开放的�
 
 - **账号登录**：保存多组账号，一键自动登录，可同时打开多个游戏窗口；每个账号可设置登录时是否也输入账号名称，以及等待的秒数。
 - **断线自动重连**：检测到断线后自动重新登录，回到原本的角色继续挂机。游戏有更新时会等更新完成再继续，不会中断。
-- **自动挂机**：提供循环、定时与角色轮替三种方式，每个游戏窗口各自设置，可在后台运行。
+- **自动挂机**：提供连续、定时与角色轮替三种方式，每个游戏窗口各自设置，可在后台运行。
 - **角色轮替挂机**：每个游戏窗口可依清单轮流挂不同角色；同一个窗口内轮替的是同一个账号、同一个服务器的角色。多个窗口可以同时各自轮替。
-- **自动钓鱼**：有两种方式。“智能钓鱼”（默认）由程序自己找浮标，内置的 AI 模型在你的电脑上判断哪个是浮标，不用截图，换浮标也找得到；“截屏钓鱼”依你截取的浮标图片找浮标。钓鱼中会实时显示钓到、每小时的数量与钓了多久。
+- **自动钓鱼**：分成「单窗口钓鱼」与「后台多开钓鱼」。单窗口钓鱼一次钓一个窗口，比较省性能、也比较稳定，建议使用；后台多开钓鱼可以同时钓好几个窗口。两种都能用“智能钓鱼”或“截屏钓鱼”。“智能钓鱼”（默认）由程序自己找浮标，内置的 AI 模型在你的电脑上判断哪个是浮标，不用截图，换浮标也找得到；“截屏钓鱼”依你截取的浮标图片找浮标。钓鱼中会实时显示钓到、每小时的数量与钓了多久。智能钓鱼一直找不到浮标时，可以改用截屏钓鱼。
+- **自我检查**：一键检查游戏文件夹、快捷键、手机通知等设置是否正常，有问题可以直接带你到要改的地方。
 - **打木桩**：让一个或多个游戏窗口按顺序自动按技能键，可自定义按键顺序、次数与等待秒数，并设置结束条件；挂机中的窗口也能打木桩，打完继续挂机。也可以直接录制你在游戏里打的一轮，自动排好按键（仅支持键盘）。
 - **排程**：到了设置的时间自动打开游戏、登录并开始挂机或打木桩，可每周重复或只执行一次。
 - **手机通知**：断线、恢复连接、换角色、任务开始与结束等状况，即时推送到手机。
 - **悬浮窗口**：不打开主窗口也能查看与控制目前的任务。
-- **问题反馈**：「功能设置」最下方的「打包记录」会把日志打包成一个压缩包存到你的电脑，由你自己发给开发者；不含密码。
+- **问题反馈**：「设置 → 更新与数据」的「打包记录」会把日志打包成一个压缩包存到你的电脑，由你自己发给开发者；不含密码。
 - **for U 版专属**：搭配专用游戏插件，依服务器记录的挂机时间换角色，达标后自动领取奖励；U 模式的窗口、账号与主程序会标示「U」，一眼就能分辨插件是否已连上。
 - 界面支持繁体中文、简体中文与 English，并提供浅色与深色主题。
 
@@ -304,21 +310,21 @@ for U 版会另外安装一个游戏插件，使用的是游戏官方开放的�
 
 为了遵守不侵入游戏的原则，钓鱼只靠影像辨识与控制键盘鼠标完成，因此：
 
-- 同一时间只能有**一个**游戏窗口钓鱼。
-- 钓鱼中的游戏窗口必须保持在**前台**，无法在后台运行。
+- **单窗口钓鱼**：一次只能钓一个游戏窗口，游戏必须保持在最前面。
+- **后台多开钓鱼**：游戏可以被其他窗口盖住，但不能最小化；Mac 也不能放到别的桌面。收竿时游戏窗口可能会闪一下、鼠标顿一下，都是正常的；一直按着鼠标键会影响收竿。开越多窗口，电脑负担越大，也不建议同时玩其他要用到鼠标的游戏。
 - 钓鱼与打木桩不能同时进行。
 
 ## for U 版游戏插件
 
 for U 版附带一个专用的游戏插件「Azeroth AFK Pulse for U」，由程序自动安装与更新，不需要自己下载。插件与程序即时连动，让 U 服的挂机更省事：
 
-- **今日挂机进度**：在游戏画面上以状态条显示服务器记录的今日挂机时间、距离达标还有多久，以及奖励是否已领取。状态条有 10 种样式，可以拖动、缩放与锁定，并可调整颜色、透明度与未填满部分的底色。
+- **今日挂机进度**：在游戏画面上以状态条显示服务器记录的今日挂机时间、距离达标还有多久，以及奖励是否已领取。状态条有 10 种样式，可以拖动、缩放与锁定，每种样式可以各自调整颜色，也能调整透明度与未填满部分的底色。
 - **自动领取奖励**：挂机时间达标后自动领取奖励（战斗中也会领取），可选择不显示奖励窗口、在后台领取。可查看本周签到天数、奖励内容与各角色的领取记录；有错过的天数时，可以在插件内补签。
 - **依服务器时间换角色**：每个角色可以设置自己的目标分钟数（默认挂满 120 分），达标后由程序自动换下一个角色。如果时间到时你正在打字、操作角色，或在副本、队伍中，插件会先询问你要现在换还是稍后再换，不会直接打断你；服务器换日时你正在玩，也会先询问。
 - **游戏内管理轮替清单**：在游戏内就能查看与调整轮替顺序（拖动排序）、加入或移除角色、暂停轮替，或立即换下一个角色；修改约 2 秒就会同步到程序。
 - **自动功能**（全部默认关闭，勾选后立即生效）：开商人时自动修装、自动卖灰色物品；竞技场／战场结束自动离开；自动确认随机队伍职责、自动回应准备确认；自动拒绝决斗、自动接受复活、自动跳过过场动画。
-- **钓鱼功能**：钓鱼时由插件自动换上钓鱼神器并抛竿（停止后换回原本的武器，可依专精各自设置），动作条不用另外放钓鱼技能；自动上鱼饵（在插件的“钓鱼”分页选择，最多 10 个），也可以放一个浮标玩具，抛竿前先换好浮标外观；背包快满时自动使用神器能量物品；手上拿着钓竿时，快速按两下右键也能抛竿。
-- **拾取功能**：钓鱼拾取与一般拾取分开设置，可以全部拾取、只拾取名单内或排除名单内的物品，也可依种类（武器、护甲、宝箱等）与品质设置“一定拾取”；史诗钥石一定会拾取。另有拾取窗口与拾取记录。
+- **钓鱼功能**：钓鱼时由插件自动换上钓鱼神器并抛竿（停止后换回原本的武器，可依专精各自设置），动作条不用另外放钓鱼技能；自动上鱼饵（在插件的“钓鱼”分页选择，最多 10 个），也可以放一个浮标玩具，抛竿前先换好浮标外观；背包快满时自动使用神器能量物品；手上拿着钓竿时，快速按两下右键也能抛竿。钓鱼时可以自动拒绝组队、决斗、公会邀请、交易与宠物对战（默认关闭）。
+- **拾取功能**：钓鱼拾取与一般拾取分开设置，可以全部拾取、只拾取名单内或排除名单内的物品，也可依种类（武器、护甲、宝箱等）与品质设置“一定拾取”；史诗钥石一定会拾取。另有拾取窗口；拾取记录按角色分开，可按账号或角色删除。
 - **配置文件**：每个角色各自保存插件设置，也可以多个角色共用同一份；可新建、复制、重置配置文件，并能导出成一串文字分享给别人，或粘贴别人的文字导入。
 - **副本名称中文化**：中文游戏中，集合石里的英文副本名称会显示为中文（支持繁中、简中）。
 - **小地图按钮**：从小地图按钮，或游戏的「界面 → 插件」打开插件设置。
@@ -368,15 +374,15 @@ Releases 中的 `…-mac.zip` 是程序自动更新用的文件，不需要手�
 
 > 1.0.1 及以前的版本可能无法正常收到更新通知，请到本页重新下载并安装最新版本；重新安装不会清除你的设置与记录。
 
-- 也可以到「功能设置 → 更新」手动检查。
+- 也可以到「设置 → 更新与数据 → 更新」手动检查。
 - 更新文件都经过数字签名验证，验证不通过的文件不会被安装。
 - 更新失败时会自动退回原本的版本。
 - 下载时同时使用多条下载线路，自动选择最快、最稳的线路；下载中断后，下次会接着下载。
 
 ## 卸载
 
-- **Windows**：程序内「功能设置 → 数据 → 卸载」，或 Windows 的「设置 → 应用」。
-- **macOS**：程序内「功能设置 → 数据 → 卸载」。
+- **Windows**：程序内「设置 → 更新与数据 → 数据 → 卸载」，或 Windows 的「设置 → 应用」。
+- **macOS**：程序内「设置 → 更新与数据 → 数据 → 卸载」。
 
 卸载时可以选择是否一并删除设置与记录，以及是否移除游戏插件（for U 版）。
 
@@ -392,10 +398,10 @@ Releases 中的 `…-mac.zip` 是程序自动更新用的文件，不需要手�
 ## 常见问题
 
 **游戏收不到按键？**
-Windows 请确认程序以管理员身份运行（默认即是），并在「功能设置」选择正确的游戏。Mac 请确认已允许「辅助功能」、「输入监控」与「屏幕录制」。
+Windows 请确认程序以管理员身份运行（默认即是），并在「设置」选择正确的游戏。Mac 请确认已允许「辅助功能」、「输入监控」与「屏幕录制」。
 
 **清单里找不到游戏窗口？**
-到「功能设置 → 启动与高级 → 自定义进程」，加入游戏的进程名称（不含 .exe）。
+到「设置 → 启动与高级 → 自定义进程」，加入游戏的进程名称（不含 .exe）。
 
 **杀毒软件显示警告，或判定有风险？**
 这是这类工具常见的误判。杀毒软件多半依程序的「行为」判断风险，而本程序为了完成挂机与钓鱼，必须做下列这些动作，刚好都是杀毒软件会特别留意的：
@@ -410,7 +416,7 @@ Windows 请确认程序以管理员身份运行（默认即是），并在「功
 
 此外，本程序使用 Nuitka 将 Python 代码编译成运行档，这种方式产生的文件结构与一般程序不同，部分杀毒软件的启发式扫描容易将其列为可疑；加上程序未使用商业代码签名凭证，且是刚发布、下载量还不多的新程序，也会让 Windows SmartScreen 等机制提高警示。
 
-作者保证：本程序不含任何病毒、木马或恶意代码，也不会窃取或上传你的账号密码与任何个人数据（详见「隐私政策」）。程序的更新也只来自本页：程序读取本页的 `u.json`／`general.json` 取得最新版本信息，并只从本页的 Releases 下载更新文件；每个文件都经过数字签名验证，被窜改过的文件不会被安装。
+作者保证：本程序不含任何病毒、木马或恶意代码，也不会窃取或上传你的账号密码与任何个人数据（详见「隐私政策」）。程序的更新文件由本页发布：程序读取本页的版本信息，读不到时改用 jsDelivr 镜像；下载时除了 GitHub，也会同时经由公开的 GitHub 下载加速站获取同一个文件。不论从哪条线路下载，都经过数字签名验证，被篡改过的文件不会被安装。
 
 如果杀毒软件拦截了本程序，可以将程序的安装文件夹加入杀毒软件的排除清单。安全与否最终仍应以你自己的判断为准；若你对此有任何疑虑，建议不要下载或安装本程序。
 
@@ -435,6 +441,7 @@ Azeroth AFK Pulse is a free AFK and fishing tool built for World of Warcraft, av
 - **Automatic character switching**: when the time is up, the next character on your list is switched in automatically; several windows can rotate at the same time.
 - **Phone alerts (ntfy)**: disconnects, reconnects, character switches, tasks starting and ending are pushed to your phone as they happen, so you always know the AFK status even away from your computer.
 - **Smart fishing**: the program finds the bobber itself and reels in when a fish bites; no picture needed, and a new bobber is found too. While fishing it shows the catches and the catches per hour.
+- **Background fishing**: fish in several game windows at the same time, even when other windows cover them, while you keep using your computer.
 - **Non-intrusive**: never reads or writes game memory or injects code; it works only through screen recognition and simulated keyboard and mouse input (see "How it works" below).
 
 ### Two editions
@@ -462,12 +469,13 @@ Setting the game's display mode to **"Windowed (Fullscreen)"** gives the most re
 - **Auto reconnect**: logs in again after a disconnect and goes back to the same character to continue. When the game has an update, it waits for the update to finish and carries on.
 - **AFK**: loop, timed and character rotation modes, set per game window and able to run in the background.
 - **Character rotation**: each game window can rotate through a list of characters; the characters in one window share the same account and the same server. Several windows can rotate at the same time.
-- **Fishing**: two ways. "Smart" (the default) finds the bobber itself: a built-in AI model on your computer tells which thing is the bobber, no picture needed, and a new bobber is found too. "Picture" looks for the bobber picture you capture. While fishing, the catches, catches per hour and the time are shown live.
+- **Fishing**: "Single window" or "Background". Single window fishes in one game window at a time, uses fewer resources and is more stable, so it is recommended; Background fishes in several windows at the same time. Both work with "Smart" or "Picture". "Smart" (the default) finds the bobber itself: a built-in AI model on your computer tells which thing is the bobber, no picture needed, and a new bobber is found too. "Picture" looks for the bobber picture you capture. While fishing, the catches, catches per hour and the time are shown live. If Smart keeps failing to find the bobber, switch to Picture.
+- **Self-check**: one click checks the game folder, hotkeys, phone alerts and other settings, and takes you straight to what needs fixing.
 - **Training dummy**: one or more game windows press your skill keys in order, with your own key order, presses and waits, and an end condition; a window that is AFK can join too and goes back to AFK afterwards. You can also record one round as you play it in the game and the keys are set up for you (keyboard only).
 - **Schedules**: at the set time the game is started, logged in, and AFK or the training dummy begins; weekly or just once.
 - **Phone alerts**: disconnects, reconnects, character switches, tasks starting and ending, sent to your phone as they happen.
 - **Floating window**: see and control the current task without opening the main window.
-- **Report a problem**: "Pack logs" at the bottom of Settings saves the log files as one zip on your computer for you to send to the developer; no passwords inside.
+- **Report a problem**: "Pack logs" under Settings > Updates & data saves the log files as one zip on your computer for you to send to the developer; no passwords inside.
 - **for U edition only**: works with its own game add-on to switch characters by the AFK time the server records, and claims the reward automatically; U mode windows, accounts and games carry a "U" tag that also shows whether the add-on is linked.
 - Interface in Traditional Chinese, Simplified Chinese and English, with light and dark themes.
 
@@ -475,21 +483,21 @@ Setting the game's display mode to **"Windowed (Fullscreen)"** gives the most re
 
 To keep to the rule of never intruding into the game, fishing relies only on image recognition and keyboard and mouse control. As a result:
 
-- Only **one** game window can fish at a time.
-- The fishing window must stay in the **foreground**; fishing cannot run in the background.
+- **Single window**: only one game window can fish at a time, and the game must stay in front.
+- **Background**: the game may be covered by other windows but must not be minimized; on a Mac it must also stay on the current desktop. The game window may flash and the mouse may pause for a moment when reeling in; this is normal. Holding a mouse button down gets in the way of reeling in. More windows put more load on the computer, and playing another game that needs the mouse at the same time is not recommended.
 - Fishing and the training dummy cannot run at the same time.
 
 ## The for U game add-on
 
 The for U edition comes with its own game add-on, "Azeroth AFK Pulse for U", which the program installs and updates for you; there is nothing to download separately. The add-on works hand in hand with the program to make AFK on the U server easier:
 
-- **Today's AFK progress**: a status bar in the game shows today's AFK time as recorded by the server, how long until the target, and whether the reward has been claimed. The bar has 10 styles; it can be moved, resized and locked, and its colours, transparency and the colour under the unfilled part can be set.
+- **Today's AFK progress**: a status bar in the game shows today's AFK time as recorded by the server, how long until the target, and whether the reward has been claimed. The bar has 10 styles; it can be moved, resized and locked; each style has its own colours, and the transparency and the colour under the unfilled part can be set.
 - **Automatic reward**: once the AFK time reaches the target, the reward is claimed automatically (also in combat), optionally in the background without showing the reward window. You can see this week's sign-in days, the rewards and each character's claim record, and make up missed days in the add-on.
 - **Switching by the server's AFK time**: each character can have its own target in minutes (full 120 minutes by default); when it is reached, the program switches to the next character. If you are typing, moving your character, or in an instance or a group at that moment, the add-on first asks whether to switch now or later instead of interrupting you; the same when the server starts its new day while you are playing.
 - **Manage the rotation in the game**: view and change the rotation order (drag to reorder), add or remove characters, pause the rotation or switch to the next character right away, all inside the game; changes reach the program within about 2 seconds.
 - **Automation** (all off by default, takes effect as soon as it is ticked): repair and sell grey items at merchants; leave finished arenas and battlegrounds; accept dungeon role checks and answer ready checks; decline duels, accept resurrections and skip cinematics.
-- **Fishing help**: while fishing, the add-on equips the fishing artifact and casts (your weapon back afterwards, set per specialization), so the Fishing spell itself is not needed on a bar; lures are put on (pick up to 10 on the add-on's Fishing page), and a bobber toy can change the bobber's look before each cast; artifact power items are used when the bags are nearly full; a quick double right-click also casts while a fishing pole is in hand.
-- **Looting**: fishing loot and normal loot are set separately: loot everything, only the items on a list, or everything except the list; items can also be "always looted" by kind (weapons, armor, chests and more) and quality; mythic keystones are always looted. A loot window and loot records are included.
+- **Fishing help**: while fishing, the add-on equips the fishing artifact and casts (your weapon back afterwards, set per specialization), so the Fishing spell itself is not needed on a bar; lures are put on (pick up to 10 on the add-on's Fishing page), and a bobber toy can change the bobber's look before each cast; artifact power items are used when the bags are nearly full; a quick double right-click also casts while a fishing pole is in hand. Party invites, duels, guild invites, trades and pet battles can be declined automatically while fishing (off by default).
+- **Looting**: fishing loot and normal loot are set separately: loot everything, only the items on a list, or everything except the list; items can also be "always looted" by kind (weapons, armor, chests and more) and quality; mythic keystones are always looted. A loot window is included; loot records are kept per character and can be deleted by account or character.
 - **Profiles**: each character keeps its own add-on settings, or several characters share one profile; profiles can be created, copied and reset, and exported as a line of text to share, or imported by pasting someone else's text.
 - **Chinese dungeon names**: in a Chinese game, the English dungeon names in the Group Finder are shown in Chinese (Traditional and Simplified).
 - **Minimap button**: opens the add-on settings, as does the game's Interface > AddOns.
@@ -539,15 +547,15 @@ The program checks for new versions itself and shows a notice when one is availa
 
 > Versions 1.0.1 and earlier may not receive the update notice. Please download and install the latest version from this page; reinstalling keeps your settings and records.
 
-- You can also check by hand in Settings > Updates.
+- You can also check by hand in Settings > Updates & data > Updates.
 - Every update is checked against a digital signature; a file that fails the check is never installed.
 - If an update fails, the previous version is restored automatically.
 - Downloads use several download routes at once and pick the fastest, most stable one; an interrupted download continues next time.
 
 ## Uninstall
 
-- **Windows**: Settings > Data > Uninstall in the program, or Windows Settings > Apps.
-- **macOS**: Settings > Data > Uninstall in the program.
+- **Windows**: Settings > Updates & data > Data > Uninstall in the program, or Windows Settings > Apps.
+- **macOS**: Settings > Updates & data > Data > Uninstall in the program.
 
 When uninstalling you can choose whether to delete your settings and records as well, and whether to remove the game add-on (for U edition).
 
@@ -566,7 +574,7 @@ Updating or reinstalling never overwrites this data.
 On Windows, make sure the program runs as administrator (the default) and that the right game is selected in Settings. On a Mac, make sure "Accessibility", "Input Monitoring" and "Screen Recording" are allowed.
 
 **The game window is not in the list?**
-Add the game's process name (without .exe) under Settings > Startup & advanced > Processes.
+Add the game's process name (without .exe) under Settings > Startup & advanced > Custom Process.
 
 **My antivirus shows a warning or flags the program as a risk?**
 This is a common false positive for tools of this kind. Antivirus software mostly judges risk by what a program does, and to handle AFK and fishing this program has to do the following, all of which antivirus software watches closely:
@@ -581,7 +589,7 @@ This is a common false positive for tools of this kind. Antivirus software mostl
 
 In addition, the program is compiled from Python into an executable with Nuitka. Files built this way are structured differently from ordinary programs, which makes some antivirus heuristics more likely to flag them. The program is also not signed with a commercial code-signing certificate and, as a newly released program, has few downloads so far, which raises warnings from mechanisms such as Windows SmartScreen.
 
-The author guarantees that the program contains no virus, trojan or malicious code of any kind, and never steals or uploads your account passwords or any personal data (see the Privacy Policy). Updates also come only from this page: the program reads `u.json` / `general.json` on this page for the latest version information and downloads update files only from this page's Releases; every file is checked against a digital signature, and a tampered file is never installed.
+The author guarantees that the program contains no virus, trojan or malicious code of any kind, and never steals or uploads your account passwords or any personal data (see the Privacy Policy). Updates are published on this page: the program reads the version information here, or from the jsDelivr mirror when it cannot be reached; files are downloaded from GitHub and, at the same time, through public GitHub download accelerators. Whichever route is used, every file is checked against a digital signature, and a tampered file is never installed.
 
 If your antivirus blocks the program, you can add its installation folder to the antivirus exclusion list. Whether to trust it is ultimately your own decision; if you have any doubts, we recommend that you do not download or install it.
 
@@ -629,31 +637,31 @@ See the Guide page in the program for more help.
 **繁體中文**
 
 - **不收集個人資料**：使用本程式不需要註冊或登入任何帳號；程式沒有任何使用統計、追蹤或廣告，也不會將你的資料傳送給開發者或任何第三方。你的遊戲帳號密碼只保存在你自己的電腦上（見下方「帳號密碼」）。
-- **本機儲存**：設定、掛機紀錄、記錄檔與你截取的浮標圖片，都只保存在你電腦上的程式資料夾中（見「資料存放位置」）。
+- **本機儲存**：設定、掛機紀錄、記錄檔與你截取的浮標圖片，都只保存在你電腦上的程式資料夾中。插件的設定與紀錄（例如拾取紀錄）由遊戲保存在遊戲的 WTF 資料夾中，同樣只在你的電腦上。
 - **帳號密碼**：帳號密碼只保存在你的電腦上，並使用作業系統內建的加密機制保護：Windows 使用 DPAPI，與目前的 Windows 使用者帳戶綁定；macOS 存放在系統「鑰匙圈」中。加密後的資料只能在原本的電腦、原本的使用者帳戶上解開，即使將檔案複製到其他電腦或其他使用者帳戶，也無法讀取。
-- **畫面辨識**：程式只在記憶體中即時分析遊戲畫面，不會保存或上傳任何畫面。智慧釣魚的 AI 模型也只在你的電腦上執行。
+- **畫面辨識**：程式只在記憶體中即時分析遊戲畫面，不會保存或上傳任何畫面。背景多開釣魚時，只擷取你勾選的遊戲視窗，即使視窗被其他視窗蓋住。智慧釣魚的 AI 模型也只在你的電腦上執行。
 - **問題回報**：「打包紀錄」只把記錄檔存成你電腦上的壓縮檔，不會自動傳送；密碼與手機通知的頻道名稱不會放進去，要不要傳給開發者由你決定。
 - **網路連線**：程式只會在下列情況連線：
-  - **檢查與下載更新**：只連線到官方發佈頁（GitHub：https://github.com/yaotingshiu/azeroth-afk-pulse-releases），讀取最新版本號並下載經數位簽章驗證的更新檔，不會傳送你的任何資料。
+  - **檢查與下載更新**：讀取官方發佈頁（GitHub：https://github.com/yaotingshiu/azeroth-afk-pulse-releases）的版本資訊，讀不到時改用 jsDelivr 鏡像；下載更新檔時除了 GitHub，也會同時經由公開的 GitHub 下載加速站（例如 gh-proxy.com）取得同一個檔案，自動使用較快的線路；每一段都經過數位簽章驗證，被竄改的內容不會被使用；不會傳送你的任何資料。
   - **手機通知**（需自行開啟）：通知內容會經由 ntfy 推播服務（ntfy.sh）傳送到你的手機；未開啟時不會傳送。
   - **斷線重連**：只測試網路與遊戲伺服器能否連線，不會傳送任何資料。
-  - 上述第三方服務（GitHub、ntfy）可能依其各自的隱私權政策記錄連線資訊，例如 IP 位址。
-- **刪除資料**：使用程式內「功能設定 → 資料 → 全部重置」，或在解除安裝時選擇一併刪除設定與紀錄，即可刪除本程式在你電腦上的所有資料。
+  - 上述第三方服務（GitHub、jsDelivr、下載加速站、ntfy）可能依其各自的隱私權政策記錄連線資訊，例如 IP 位址。
+- **刪除資料**：使用程式內「設定 → 更新與資料 → 資料 → 全部重置」，或在解除安裝時選擇一併刪除設定與紀錄，即可刪除本程式在你電腦上的所有資料。插件的設定與紀錄不包含在內，可在插件內刪除拾取紀錄，或自行刪除遊戲 WTF 資料夾中的 AzerothAFKPulseU.lua。
 - **政策更新**：本政策如有修改，將公布於官方發佈頁（https://github.com/yaotingshiu/azeroth-afk-pulse-releases）。
 
 **English**
 
 - **No personal data collected**: you do not need to register or sign in to anything to use the program; it has no usage statistics, tracking or advertising, and sends none of your data to the developer or any third party. Your game account passwords stay on your own computer (see "Account passwords" below).
-- **Stored on your computer**: settings, AFK records, log files and the bobber pictures you capture are kept only in the program's data folder on your computer (see "Where data is stored").
+- **Stored on your computer**: settings, AFK records, log files and the bobber pictures you capture are kept only in the program's data folder on your computer. The add-on's settings and records (such as loot records) are kept by the game in its WTF folder, also only on your computer.
 - **Account passwords**: account passwords are kept only on your computer and protected by the operating system's built-in encryption: DPAPI on Windows, tied to your current Windows user account, and the system Keychain on macOS. The encrypted data can only be unlocked on the same computer and the same user account; copied to another computer or another user account, it cannot be read.
-- **Screen recognition**: the program analyzes the game screen in memory only, as it happens, and never saves or uploads any screen image. Smart fishing's AI model also runs only on your computer.
+- **Screen recognition**: the program analyzes the game screen in memory only, as it happens, and never saves or uploads any screen image. Background fishing captures only the game windows you ticked, even when other windows cover them. Smart fishing's AI model also runs only on your computer.
 - **Report a problem**: "Pack logs" only saves the log files as a zip on your computer and sends nothing by itself; passwords and the phone alert channel name are left out, and whether to send it to the developer is up to you.
 - **Network connections**: the program connects to the internet only in these cases:
-  - **Checking for and downloading updates**: only the official release page (GitHub: https://github.com/yaotingshiu/azeroth-afk-pulse-releases), to read the latest version number and download update files verified by digital signature. None of your data is sent.
+  - **Checking for and downloading updates**: the version information is read from the official release page (GitHub: https://github.com/yaotingshiu/azeroth-afk-pulse-releases), or from its jsDelivr mirror when GitHub cannot be reached; update files are downloaded from GitHub and, at the same time, through public GitHub download accelerators (for example gh-proxy.com), using whichever route is faster. Every piece is checked against the digital signature, so altered content is never used. None of your data is sent.
   - **Phone alerts** (only if you turn them on): the alert text is sent to your phone through the ntfy push service (ntfy.sh). Nothing is sent while alerts are off.
   - **Auto reconnect**: only tests whether the internet and the game server can be reached. No data is sent.
-  - The third-party services above (GitHub, ntfy) may record connection information such as your IP address under their own privacy policies.
-- **Deleting your data**: Settings > Data > Reset all in the program, or choosing to delete settings and records when uninstalling, removes all of the program's data from your computer.
+  - The third-party services above (GitHub, jsDelivr, the download accelerators, ntfy) may record connection information such as your IP address under their own privacy policies.
+- **Deleting your data**: Settings > Updates & data > Reset all in the program, or choosing to delete settings and records when uninstalling, removes all of the program's data from your computer. The add-on's settings and records are not included: delete loot records in the add-on, or delete AzerothAFKPulseU.lua in the game's WTF folder yourself.
 - **Changes**: any change to this policy will be published on the official release page (https://github.com/yaotingshiu/azeroth-afk-pulse-releases).
 
 </details>
