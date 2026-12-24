@@ -1,9 +1,9 @@
 {
- "version": "1.2.2",
+ "version": "1.2.3",
  "notes": {
-  "zh-TW": "‧新增更新加速：多條下載線路，自動選擇最快、最穩線路，中國大陸使用者下載更快。\n‧新增帳號登入可依帳號設定是否輸入帳號名稱及等待秒數。\n‧優化選擇視窗的綠框，淺色模式也看得清楚。\n‧優化 Mac 更新程式後系統權限的提示。\n‧優化遊戲更新判斷邏輯。",
-  "zh-CN": "‧新增更新加速：多条下载线路，自动选择最快、最稳线路，中国大陆用户下载更快。\n‧新增账号登录可依账号设置是否输入账号名称及等待秒数。\n‧优化选择窗口的绿框，浅色模式也看得清楚。\n‧优化 Mac 更新程序后系统权限的提示。\n‧优化游戏更新判断逻辑。",
-  "EN": "‧New: faster updates - several download routes, the fastest and most stable one is chosen automatically; faster downloads in mainland China.\n‧New: account login can be set per account: whether to type the account name, and the waiting times.\n‧Improved the green frame on window choices, now easy to see in light mode too.\n‧Improved the Mac system permission notice after a program update.\n‧Improved how game updates are detected."
+  "zh-TW": "‧新增「背景多開釣魚」：可同時釣多個遊戲視窗，且可於背景執行。\n‧新增自我檢查：一鍵檢查遊戲資料夾、快捷鍵、手機通知等是否正常。\n‧新增懸浮窗轉圈效果、顏色與大小設定。\n‧新增打木樁可依視窗設定操作遊戲時是否暫停。\n‧優化釣魚演算法，容錯度提升。\n‧優化介面配色與動態效果，並降低效能消耗。\n‧調整設定頁分類，更容易找到功能。\n‧修復 Mac 快捷鍵異常問題。",
+  "zh-CN": "‧新增「后台多开钓鱼」：可同时钓多个游戏窗口，且可在后台运行。\n‧新增自我检查：一键检查游戏文件夹、快捷键、手机通知等是否正常。\n‧新增悬浮窗转圈效果、颜色与大小设置。\n‧新增打木桩可按窗口设置操作游戏时是否暂停。\n‧优化钓鱼算法，容错度提升。\n‧优化界面配色与动态效果，并降低性能消耗。\n‧调整设置页分类，更容易找到功能。\n‧修复 Mac 快捷键异常问题。",
+  "EN": "‧New: background fishing - fish in several game windows at the same time, in the background.\n‧New: self-check - one click checks the game folder, hotkeys, phone notifications and more.\n‧New: ring effect, colour and size settings for the floating window.\n‧New: for the training dummy, choose per window whether it pauses while you play.\n‧Improved the fishing algorithm, now more fault-tolerant.\n‧Improved the interface colours and animations, with lower resource use.\n‧Rearranged the settings pages so features are easier to find.\n‧Fixed hotkey problems on Mac."
  },
  "mirrors": [
   {
@@ -20,72 +20,38 @@
   }
  ],
  "windows": {
-  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.2/AzerothAFKPulse-Setup.exe",
-  "sha256": "67089e785287e41e7cb0838da780b5d241230b9b6ecb8fbcdd52f4ac99ac78e2",
-  "size": 98584064,
+  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.3/AzerothAFKPulse-Setup.exe",
+  "sha256": "3fbb14ba4efce3da31ecd8a70e9d0c58d91dddd2f8fd8a663963f32e0d6ffd69",
+  "size": 99885568,
   "pieces": {
    "size": 4194304,
    "sha256": [
-    "03ba79287df1bb81360140369d2b2ab5b0de6be3f50d551199ddebfd39ae597a",
-    "73b3ef4b9ec7e3105a62af0f05a17b90e47f0e0436378c975b04a0f481541b33",
-    "d3f8637f41087de415afc2a225e0d11d22403b68bee590a2b74d8bf452320625",
-    "a6785e52a471c8a98de38b7931b46a274085f03c2f658e6d3c75f732d6b6ce67",
-    "8da33946e41a7d6711c16f5c8f999734b461f84810f09ab31ddc68c26c724788",
-    "39b2c2d788715e83e0ecd96eb0388e36a74570cf5d54695e7e144dc7ab1d2fb9",
-    "452abc6d2a460472df97c73f163beb0d0a3a5ebaf2a469fce0f0ae253658f592",
-    "d6505fcb0ef455c3a9888e867d740f3ecfa7344a8e979f9ff67587b190145194",
-    "069f7347a4f42fbaf453a1772a9985004c8df73d08b55dea4cd2ab9d9be6e7d5",
-    "0a51ecdee3c9e8ec64035313e4092d56a3a1a19aad99301247622f0ce3d8a2c8",
-    "ad906e12cdd7512374accca79c9aebc35222f5db8a5f92461f3b76ed7e612a98",
-    "62974a9aa066a871bb72f8b7be3ed66cba502ea9eb338084ee14a882054d277c",
-    "09b8de6154a43e92aaaddaa3c9c0055fa5602490b4cacbe9e5e9a8fb7649b831",
-    "26b831091f5adebe021560381c561aa62c1a0d142e70809dad336e65cca02b53",
-    "6eb8593f9af58fede9bb18740404b4191f181a727806f1583fbe71e1dd1fe545",
-    "0b0cb26b9e919db0981200b2b995aaf7c882314018c1cf09af68d9fafa33d2f3",
-    "be55b9656c25b8de596dafc89f0c3171b4cfba4567a84f0c8dd9d9aacb509cbd",
-    "7678db1b3d15ade985ec3ff3fea1cac5d15b5b560ca0290bfe3b082ad0dd64e8",
-    "f9f94315d485357d659ef5790016ed06d56233f1cc3051465b7bba5e913e715d",
-    "23afa1d3a3c9f0ce40f314286c8d130bf9725cd4461f4f34b7cb6a70409df1e5",
-    "1c4a3f8fdc2d1cff66d74103209d69110c6cc085f607541baaf6d502ae3572f9",
-    "45062bff803750fc5b371aedc504317c1dee30f8fbd595e75563aeb6a0dafeac",
-    "0febc85d82991cf562d761c6d4a1b8a280fc636b75a7558234a3475c9c905388",
-    "36df92f740e5ca54e98f5d4b4c89aaa7af7e32a590c1da8abf74eede258cbbd7"
+    "2004d05956ec76d9339758d2499c351314a326383959867a419bfaf1be27d175",
+    "9ba20638e57a319a49494005f5549ec3852a5ae20e1203b417ebe2c8fd02806f",
+    "213f8eec536db5ee6edb29169b7468ecf8b5da9505911c92cce7641808d808f7",
+    "3cb83fcd3fbba6c8964da7da5117b0b7f06834a2c42d82332f1d01d1fdd451e6",
+    "3f22078fef2e4a2f0a287682e62c5e7d8556683cb5f077a3d6a6743e1db6fd1a",
+    "107b4e5f8c517e813ec727eb57ee8f6bca416e42c95f7741f6304b8ace36aa87",
+    "efc550d22bafc09b915e406ba30ca93e33f0f27b7a9496043affca165dc21569",
+    "42b389730e1884dc0e0729675f78bb610500edbf72708515f366a0ea42ff2604",
+    "39acbd1ba7c3abbeada5d601068080efb3c804971ce815fb7c75d62f2c578f99",
+    "d1ed4923a947eb53078460f331827fddd8395abd0e22879619cf6978ca4b69d9",
+    "65142f3fe9f1c0228f569ecb6879cdf904cca5c4db34cd7f54d1452c3c7a8427",
+    "fb8996e61072a8e1d6dee2008fa516450c538e6b8b615e278e9cdb9946adef39",
+    "70b7a49e817415cd58a24c12ba3e60af827dabb6b22264f9b2a525f8fecf42f2",
+    "3c183578267529a1c84b6720050f555a91f80b784b52b2700e5a3c49244da557",
+    "6cf9cb8f2e8079e7181b76fcaac464be9fff1f292eccd61ad9b1432e980c23f7",
+    "f1fd7d0f6a1fdf61ccd922b32706baa565d93f523252bb74b3006ab06bb3fc55",
+    "3c1ba1d7a04c076301a1a0182acab15456c23249dd15da3af9b8806b66757a7b",
+    "649d5a6b7ff9a5c4ed29e5cd6eee885434824415e934868f8953a2d830658c26",
+    "051ab6eda471fb658d73fb19082bc1184ffb51cf22b33128bff6c18f42710c66",
+    "8ddd2e05a7af1b0a29bfe2dd9ed66e0b5fcd6e2eb72abf793a70032643186d63",
+    "1f2eb78293f5ac89d1fd399181a412f190ddb6d000d34d3beec131317a2d45b1",
+    "9a1492aa4d53f19fad87a3a6fb1bc66048dc0be22a5399586b1b82c5187b39af",
+    "3b4167d7cd33ed30ec89dae4bc997f56e94712529b0bef6a981c0f0e629fc9ba",
+    "daf57145a99047f58bffe89814a48c561f15f6c902611557c70996cd345830af"
    ]
   }
  },
- "mac": {
-  "url": "https://github.com/yaotingshiu/azeroth-afk-pulse-releases/releases/download/v1.2.2/AzerothAFKPulse-mac.zip",
-  "sha256": "7901c9135f5fd6b840b215e6b9070d7fdafd898a308ab7ba452be0d8fe84c3bb",
-  "size": 99597845,
-  "pieces": {
-   "size": 4194304,
-   "sha256": [
-    "50ebcad0c7a90dd32db6b4776e4765d2b56a1d4f5b6937d09cd7ececd25428da",
-    "599f1185e3b302d22505ae5a9b1702521ddb35e20a2a7a2a537e17a28b58e2f7",
-    "2fc776ea5d946d1d1b03f943bf989d1e77ed0fce8399e62abf43737ff6cca1ff",
-    "6a8979ba9ba915b815efe5bbd797535a48e6cae519e3ed81a03e01b092d64d8f",
-    "ada278373963f1d24611adfaaa846692b0807ad758df78b9a59e167ee2986249",
-    "b0884ba858307368424621a70931e54b2768d6ab91bc83f9629577653fc8dd77",
-    "0a80a62e677db84b38b826d4a47adfb786ff777473ba792061221f1d4c15f4dc",
-    "e5884add8f3c5e01e75bca01efe40552b8aad2201033cc7052a831b6678f391d",
-    "4637387d26ae55901c5021045f0b22a9c558175673898b53b56c6844ff24208d",
-    "79abc32fd3cd9fe5c531d4025b6cbeecfb79b3b12c4defed74599cf2c88ccffc",
-    "4aa630482067d5eb280bb335a19e1c39198ebd20b138764af4fed3224b4563e0",
-    "29ecc3eaeae14c71ab06b6ef7ffa050f5e983da989bcb2ffd311fadc3f5dfdde",
-    "e58df5518eca35e498866a2f9385a7d97a0a3ce2c8efd5ee50c9da7ace15fd42",
-    "d8c0a032ee7bb873b150e328c46a50a5283ce262d623aaabc4be6e476b92b74e",
-    "0bacf38f3f08af2f07b8183cff5dc056ad93cdbf639219315b47e46052a8083a",
-    "eb3c07f65b534477b040fc4c6783eccc0fd6cc032c5b8f3e7e8cfd79e9241008",
-    "0478e8b353e3a67da562623804fd27c85987fb09f8b0d2c14c0f272c6a9c8d1b",
-    "d472ac8070883c26471cac796f4baf35a6d0a1276415216eb884cac6307163b4",
-    "eb04e8ae51138cc0921004a5ec43b9e23511aa299ddff7a631c1845854e9e3b5",
-    "6eb8d84d68cb8725f54f9886b2184c7a8a907e1d861f71595fab9a6a23918af1",
-    "1c8d1adf14d939aeaea2be8bb6d68705e62b09e289af689a47cc8f7fde5eaac1",
-    "10961d3ecfe807111a2ef295c1ec638308ae245caa15d19fd778fb997451ce4e",
-    "eb4f40727bb76f232ac463d45a6a9e27893c7d47389f8160f190081b0f722c47",
-    "3a8bbb36891c2d3ebf7acd0d736657f41fe1934e548e860426bdce7bd11ab5fe"
-   ]
-  }
- },
- "sig": "11304150c283e999e542d5b69ee18629bbc9d0f934084a4f318d2dab66276ed3c5d219c0a6b5dc5094397256625d0001a452467f8df0d1f39a2b8192e243e806"
+ "sig": "7629d30650b7a599a13465102bc2d5bf5adf952d900b8c4f21cb6feafe1b037826aa1fb189f89c2daddd863deb02c03da4473670ce90fedd81caae1926e7cd0f"
 }
